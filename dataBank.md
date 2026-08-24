@@ -726,6 +726,9 @@ github.com/NimeshBhavsar/Studierendenwerk-Dortmund-Freie-Zimmer
 **RealGames Beverage Market Analysis**
 github.com/NimeshBhavsar/beverage-market-abm-validation
 
+**Energy Operations Forecast (energy market price/demand reporting pipeline)**
+github.com/NimeshBhavsar/Energy-Operations-Forecast
+
 
 
 ---
@@ -780,22 +783,67 @@ Nimesh Jitendra Bhavsar is a Data Scientist and MSc Data Science student at TU D
 ---
 ---
 
-# 25. Planned / To-Build Projects (NOT YET BUILT — internal tracking only)
+# 25. Project 6: Energy Operations Forecast
 
-## Project P1: Market Risk Reporting Dashboard with an AI Reporting Assistant
+**Area:** Energy market operations reporting, forecasting pipeline, scenario stress-testing
+**Tools:** Python, pandas, Streamlit, Plotly, Parquet/CSV, cron, Airflow, Power BI (ingestion target), Google OAuth2
+**Repository:** github.com/NimeshBhavsar/Energy-Operations-Forecast
 
-**Status:** PLANNED — placed on the CV for the Uniper application (01, 24.08.2026).
-**MUST be built before or immediately after sending the application.** Build effort: 1–2 weeks.
-**Gap it covers:** Power Apps, Power Automate, DAX, semantic models, energy / market-risk domain.
+### Dataset
 
-**Scope as claimed on the CV:**
-* Power BI report over ~26,000 hourly records of public European day-ahead electricity market data (SMARD.de / ENTSO-E Transparency Platform — both free).
-* Star-schema semantic model; DAX measures for price volatility, 95% Value-at-Risk, mark-to-market P&L.
-* SQL + Python data preparation and validation layer.
-* Power Automate flow: alert stakeholders when a risk KPI breaches its limit.
-* Power Apps canvas form: maintain the KPI limits without editing the report.
-* RAG reporting assistant over report documentation / KPI definitions (plain-language "how is this measure calculated" answers).
+`fact_energy_market.parquet` - 9,651 records, 30-minute intervals, 2025-07-06 to 2025-09-11 (~9 weeks),
+three Australian NEM regions: NSW1, QLD1, VIC1.
 
-**No performance numbers claimed** — only the record count, which must be verified when built.
-**To do:** create repo `github.com/NimeshBhavsar/<name>` and add the link to the CV once public.
+Column groups: market (RRP $/MWh, TOTALDEMAND MW), temporal (hour, day_of_week, is_weekend, peak_period),
+weather (temp, humidity, rain, sunshine, shortwave radiation, wind speed), engineered (1h/12h/24h lags,
+3h/6h/24h rolling means, temp_bin, spike_flag, compound high-temp/low-solar/peak-hour flag).
 
+### Work
+
+End-to-end operational pipeline: historical half-hourly data -> 7-day forward price and demand profile
+per region (336 intervals x 3 regions = 1,008 rows per scenario) -> scenario stress-test -> three
+publication channels.
+
+Scenario model: `forecast_baseline.csv`, `forecast_scenario_shock.csv` (price ~1.3x, demand ~1.15x, with
+an additional 1.5-2.5x multiplier on peak intervals), `forecast_scenario_delta.csv` (interval-level
+difference driving the risk assessment and financial-impact views).
+
+Delivery channels:
+1. Five-page Streamlit/Plotly dashboard - executive summary with headline KPIs and risk assessment,
+   regional comparison with inter-regional spreads, price spikes, weather impact, scenario comparison.
+   Shared region selector and forecast-period date filter.
+2. Flat typed CSVs written for direct Power BI import (datetime / region / forecast_price /
+   forecast_demand), designed for a scheduled Power BI refresh pointed at the `data/` directory.
+3. Automated weekly email delivery of the three CSVs via cron; Airflow DAG example included.
+
+Also implemented a full Google OAuth2 authorization-code flow with PKCE and state verification
+(currently bypassed to a demo user so the app can be evaluated without credentials).
+
+### HONESTY CONSTRAINTS - important when writing applications
+
+* The baseline forecast generator is a **heuristic profile model**, not a trained statistical or ML model:
+  historical regional mean x time-of-day multiplier x weekend multiplier x Gaussian noise.
+* **No accuracy metrics exist anywhere in the repo.** Never claim forecast accuracy, MAE/RMSE, or
+  "predictive model performance" for this project.
+* The forecast generator is deliberately isolated behind `_forecast_price()` / `_forecast_demand()` as a
+  swappable seam for a trained model - that design decision IS a legitimate claim.
+* The dashboard is Streamlit, NOT Power BI. Power BI is the ingestion/refresh target for the CSV outputs.
+  Do not claim Power BI semantic models, DAX measures, Power Apps or Power Automate from this project.
+* The financial impact calculator sizes exposure from a user-entered portfolio size against the modelled
+  price delta - illustrative only, never a claim about realised returns or savings.
+
+### Strong Application Angles
+
+Useful for:
+
+* Energy / utilities / commodity trading
+* Market risk and regulatory reporting
+* BI and reporting roles (dashboard design, KPI reporting, scheduled delivery)
+* Data engineering / pipeline automation
+* Scenario and sensitivity analysis
+* Stakeholder-facing analytics
+
+Also the strongest available evidence of self-initiated, end-to-end ownership: data -> dashboard ->
+scheduled delivery, in the energy domain.
+
+---

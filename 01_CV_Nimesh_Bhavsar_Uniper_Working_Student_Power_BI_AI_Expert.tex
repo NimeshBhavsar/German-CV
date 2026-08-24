@@ -123,18 +123,18 @@
 %-----------PROFILE / SUMMARY-----------
 \section{\textbf{Profile}}
 \vspace{4pt}
-\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma, where I built enterprise \textbf{retrieval-augmented generation (RAG)} systems and \textbf{Agentic AI} workflows for a Fortune-50 client. I pair \textbf{Power BI} reporting, \textbf{SQL} and \textbf{Python} with hands-on \textbf{Generative AI / LLM} delivery, and have built a Power BI market-risk dashboard with an AI reporting assistant on public European power-market data. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 6 months}; based in Dortmund, about one hour from D\"usseldorf for on-site days.}
+\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma, where I built enterprise \textbf{retrieval-augmented generation (RAG)} systems and \textbf{Agentic AI} workflows for a Fortune-50 client. I pair \textbf{Power BI} reporting, \textbf{SQL} and \textbf{Python} with hands-on \textbf{Generative AI / LLM} delivery, and built \textbf{Energy Operations Forecast}, an end-to-end electricity-market price and demand reporting pipeline with scenario stress-testing and automated report delivery. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 6 months}; based in Dortmund, about one hour from D\"usseldorf for on-site days.}
 \vspace{4pt}
 
 %-----------SKILLS-----------
 \section{{\textbf{Skills}}}
 \resumeItemListStart
-  \resumeItem{\textbf{Reporting \& Microsoft Power Platform:} Power BI (semantic models, DAX measures, report and dashboard design), Power Apps, Power Automate, Microsoft Office (Excel: PivotTables, Power Query), Tableau.}
+  \resumeItem{\textbf{Reporting \& Dashboards:} Power BI, Tableau, Streamlit, Plotly, Matplotlib/Seaborn, Microsoft Office (Excel); KPI and scenario reporting, scheduled and automated report delivery.}
   \resumeItem{\textbf{Artificial Intelligence \& Generative AI:} Generative AI, Large Language Models (LLMs), Enterprise RAG, AI agents / agentic workflows, chatbots and intelligent assistants, semantic search, embedding models, context orchestration, workflow automation.}
-  \resumeItem{\textbf{Programming \& Data Modelling:} SQL, DAX, Python (pandas, NumPy, scikit-learn, PyTorch, statsmodels), R (tidyverse, brms); star-schema data modelling, data preparation and validation.}
+  \resumeItem{\textbf{Programming \& Data Modelling:} SQL, Python (pandas, NumPy, scikit-learn, PyTorch, statsmodels), R (tidyverse, brms); data modelling, feature engineering, data preparation and validation, Parquet/CSV pipelines.}
   \resumeItem{\textbf{Data Analytics \& Statistics:} Predictive modelling (XGBoost, Random Forest), A/B testing and experimental design, Bayesian hierarchical modelling, time series analysis, hypothesis testing (t-test, ANOVA, $\chi^2$), Monte Carlo simulation, SHAP explainability.}
-  \resumeItem{\textbf{Cloud \& Tools:} AWS (storage tiering / cost optimisation), Git/GitHub, VS Code, LaTeX, R Markdown.}
-  \resumeItem{\textbf{Currently learning:} Microsoft Copilot Studio and Microsoft Fabric --- in progress, expected 11.2026.}
+  \resumeItem{\textbf{Automation, Cloud \& Tools:} Workflow automation (cron scheduling, Airflow DAGs, automated email reporting), OAuth2 integration, AWS (storage tiering / cost optimisation), Git/GitHub, VS Code, LaTeX.}
+  \resumeItem{\textbf{Currently learning:} Microsoft Power Platform (Power Apps, Power Automate) and Microsoft Fabric --- in progress, expected 11.2026.}
 \resumeItemListEnd
 \vspace{2pt}
 
@@ -197,14 +197,15 @@
 \resumeSubHeadingListStart
 \vspace{4pt}
 \resumeProjectHeading{
-\textbf{\textcolor{accent}{Market Risk Reporting Dashboard with an AI Reporting Assistant}}
-$|$ \emph{Power BI, DAX, Power Automate, LLM/RAG}
+\textbf{\href{https://github.com/NimeshBhavsar/Energy-Operations-Forecast}{\textcolor{accent}{Energy Operations Forecast}}}
+$|$ \emph{Energy Market Price \& Demand Reporting Pipeline}
 }{}
 \vspace{2pt}
 \resumeItemListStart
-  \resumeItem{Built an interactive \textbf{Power BI} report for day-ahead power price and position risk reporting on roughly \textbf{26,000 hourly records} of public European electricity market data, structured as a star-schema \textbf{semantic model} with \textbf{DAX} measures for price volatility, 95\% Value-at-Risk, and mark-to-market P\&L.}
-  \resumeItem{Prepared and validated the data layer in \textbf{SQL} and \textbf{Python}, and automated distribution with a \textbf{Power Automate} flow that notifies stakeholders when a risk KPI breaches its limit, plus a \textbf{Power Apps} canvas form for maintaining those limits without editing the report.}
-  \resumeItem{Implemented a \textbf{retrieval-augmented (RAG) reporting assistant} over the report documentation and KPI definitions, so business users can ask in plain language how a measure is calculated instead of raising an ad-hoc request to the reporting team.}
+  \resumeItem{Built an end-to-end operational forecasting pipeline for the Australian National Electricity Market over \textbf{9,651 half-hourly records} across three market regions, combining price, demand and weather data with engineered lag and rolling features to produce a \textbf{7-day forward price and demand profile} (1,008 intervals per scenario).}
+  \resumeItem{Added \textbf{scenario stress-testing} --- a baseline case, a shock case with peak-interval price and demand multipliers, and an interval-level delta --- driving the risk assessment and portfolio cost-exposure views used for hedging and load-shifting decisions.}
+  \resumeItem{Published results three ways for different audiences: a five-page interactive \textbf{Streamlit/Plotly} dashboard (executive summary, inter-regional spreads, price spikes, weather impact, scenarios), typed flat files shaped for scheduled \textbf{Power BI} refresh, and \textbf{automated weekly report delivery} via cron (Airflow DAG included).}
+  \resumeItem{Designed the forecast generator behind a swappable interface so a trained model can replace the rule-based baseline without touching the pipeline, dashboard or delivery layers.}
 \resumeItemListEnd
 
 \resumeProjectHeading{
