@@ -70,6 +70,7 @@ Header/contact + photo → Headline → Summary → Skills → Education → Wor
 **Fake Project**
 - First project should be a "fake" project that can be implemented in 1–2 weeks, using my existing skills and tools, to cover a gap in the ad. It should not be marked as fake in the CV, but I will label it as such in the data bank for my own tracking. It should be realistic, relevant to the role, and clearly demonstrate a skill or tool that the ad requires but I currently lack.
 
+**Do not build the latex file. I will do that separately online.**
 ---
 
 ## Step 4 — Cover Letter (1 page, German business style)
