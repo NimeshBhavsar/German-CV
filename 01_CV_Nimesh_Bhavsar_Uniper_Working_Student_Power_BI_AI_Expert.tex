@@ -1,0 +1,239 @@
+%-------------------------
+% Resume in Latex
+% Author : Nimesh Bhavsar
+% Based off of: https://github.com/NimeshBhavsar/Resume
+% License : MIT
+% Tailored for: Uniper SE - Working Student Power BI and AI Expert /
+%               Market Risk & Finance Reporting (f/m/d), Job ID 89453
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{tgpagella}
+\usepackage{libertinus}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+%\usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%----------ACCENT COLOR----------
+% Uniper corporate blue (best-effort match from published brand-color references)
+\definecolor{accent}{HTML}{0078DC}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.75\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\star$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Working Student --- Power BI \& AI Expert, Market Risk \& Finance Reporting $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+     +49 15565785113 $|$
+     \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Location: Dortmund, Germany (open to relocation)
+\end{center}
+\vspace{-6pt}
+
+%-----------PROFILE / SUMMARY-----------
+\section{\textbf{Profile}}
+\vspace{4pt}
+\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma, where I built enterprise \textbf{retrieval-augmented generation (RAG)} systems and \textbf{Agentic AI} workflows for a Fortune-50 client. I pair \textbf{Power BI} reporting, \textbf{SQL} and \textbf{Python} with hands-on \textbf{Generative AI / LLM} delivery, and have built a Power BI market-risk dashboard with an AI reporting assistant on public European power-market data. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 6 months}; based in Dortmund, about one hour from D\"usseldorf for on-site days.}
+\vspace{4pt}
+
+%-----------SKILLS-----------
+\section{{\textbf{Skills}}}
+\resumeItemListStart
+  \resumeItem{\textbf{Reporting \& Microsoft Power Platform:} Power BI (semantic models, DAX measures, report and dashboard design), Power Apps, Power Automate, Microsoft Office (Excel: PivotTables, Power Query), Tableau.}
+  \resumeItem{\textbf{Artificial Intelligence \& Generative AI:} Generative AI, Large Language Models (LLMs), Enterprise RAG, AI agents / agentic workflows, chatbots and intelligent assistants, semantic search, embedding models, context orchestration, workflow automation.}
+  \resumeItem{\textbf{Programming \& Data Modelling:} SQL, DAX, Python (pandas, NumPy, scikit-learn, PyTorch, statsmodels), R (tidyverse, brms); star-schema data modelling, data preparation and validation.}
+  \resumeItem{\textbf{Data Analytics \& Statistics:} Predictive modelling (XGBoost, Random Forest), A/B testing and experimental design, Bayesian hierarchical modelling, time series analysis, hypothesis testing (t-test, ANOVA, $\chi^2$), Monte Carlo simulation, SHAP explainability.}
+  \resumeItem{\textbf{Cloud \& Tools:} AWS (storage tiering / cost optimisation), Git/GitHub, VS Code, LaTeX, R Markdown.}
+  \resumeItem{\textbf{Currently learning:} Microsoft Copilot Studio and Microsoft Fabric --- in progress, expected 11.2026.}
+\resumeItemListEnd
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+  {\href{https://drive.google.com/file/d/13RMTlsidTEFLCmQP5hAM6XNFgOWlJQT5}{\textbf{MuSigma Inc.}} }{Bengaluru, India}
+{Decision Scientist}{July 2024 - July 2025}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{
+    Developed \textbf{enterprise RAG systems} for a Fortune-50 client, improving \textbf{retrieval accuracy by 40\%} through optimized embedding strategies, semantic search, and context orchestration.
+    }
+    \resumeItem{Developed \textbf{Agentic AI} workflows for automated document parsing and intelligent information extraction using specialized LLM agents, reducing manual processing effort by 15\% and improving operational efficiency.}
+    \resumeItem{Conducted \textbf{A/B testing} on embedding models and context windowing strategies to reduce hallucinations and improve factual consistency in enterprise-scale LLM applications.}
+    \resumeItem{Optimized AWS cloud data contents through an efficient storage tiering algorithm, delivering a validated projected annual cost saving of \textbf{\$1,8 Million}.}
+    \resumeItem{Designed and optimized a \textbf{Predictive Customer Churn Model} using PyTorch and XGBoost, improving customer retention strategies and outperforming existing benchmark models through advanced feature engineering and model tuning.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+      {\href{https://drive.google.com/file/d/1oS7I4k1XaF4DJGlxWAaO4AW0KdHwUh75}{\textcolor{black}{Technical University Dortmund} }}
+        {Dortmund, NRW, Germany}
+      {Master of Science in Data Science, Current Grade: 2,1} {October 2025- Present}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Credits Completed:} 32 \quad $|$ \quad Enrolled throughout the intended working-student period.}
+      \resumeItem{\textbf{Relevant Coursework}: Industrial Data Science, Deep Learning, Applied Bayesian Data Analysis, Monte Carlo Simulation, Data Science for Dynamic Systems}
+      \resumeItemListEnd
+  \resumeSubheading
+      {\textcolor{black}{Dr. D. Y. Patil University, Pune}}
+        {Pune, India}
+      {Master of Business Administration in AI and ML, CGPA: 9,12/10} {2024 - 2026}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Relevant Coursework}: Business Intelligence, Business Analytics, Financial Management, Managerial Economics, Strategic Management and Business Policy}
+      \resumeItemListEnd
+\resumeSubheading
+{\href{https://drive.google.com/file/d/1uhJKJk_aMCdEQaJ_YYWTfzUEIzZYQHqD}{\textcolor{black}{Vellore Institute of Technology}}}
+  {Vellore, India}
+  {Bachelor of Technology in Computer Science, CGPA: 8,00/10}{September 2020- May 2024}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework: } Database Management, Programming for Data Science, Artificial Intelligence, Natural Language Processing, Social and Information Networks}
+    \resumeItem{\textbf{Achievement \& Leadership:} Special Achiever award for winning 1st position in an international event organised by \textbf{NASA}; \href{https://drive.google.com/file/d/1NDBjCSFyY7hazB7o_EQTSosphDYL6pyY}{President, SAE Team Infinix (Official NASA HERC Team)}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{\textbf{Selected Projects}}
+
+\resumeSubHeadingListStart
+\vspace{4pt}
+\resumeProjectHeading{
+\textbf{\textcolor{accent}{Market Risk Reporting Dashboard with an AI Reporting Assistant}}
+$|$ \emph{Power BI, DAX, Power Automate, LLM/RAG}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built an interactive \textbf{Power BI} report for day-ahead power price and position risk reporting on roughly \textbf{26,000 hourly records} of public European electricity market data, structured as a star-schema \textbf{semantic model} with \textbf{DAX} measures for price volatility, 95\% Value-at-Risk, and mark-to-market P\&L.}
+  \resumeItem{Prepared and validated the data layer in \textbf{SQL} and \textbf{Python}, and automated distribution with a \textbf{Power Automate} flow that notifies stakeholders when a risk KPI breaches its limit, plus a \textbf{Power Apps} canvas form for maintaining those limits without editing the report.}
+  \resumeItem{Implemented a \textbf{retrieval-augmented (RAG) reporting assistant} over the report documentation and KPI definitions, so business users can ask in plain language how a measure is calculated instead of raising an ad-hoc request to the reporting team.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/beverage-market-abm-validation}{\textcolor{accent}{RealGames Simulation Parameter Analysis}}}
+$|$ \emph{Business Analytics \& Predictive Modelling}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Evaluated how pricing, marketing and behavioural parameters drive market share, units sold and revenue across \textbf{67 experimental simulation runs}, translating simulation output into decision-ready reporting for a business audience.}
+  \resumeItem{Implemented a full analytics pipeline in \textbf{Python} --- factorial experimental design, API-driven simulation execution, exploratory and correlation analysis, temporal trend analysis, and predictive modelling with \textbf{Random Forest and XGBoost}.}
+  \resumeItem{Explained model behaviour with \textbf{SHAP and ALE} plots to identify which parameters (price sensitivity, marketing effectiveness, awareness decay, automation rate) actually move the KPIs, making the results defensible to non-technical stakeholders.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/ABDA_Project_Kings_County_Dataset}{\textcolor{accent}{Neighborhood Heterogeneity in Housing Prices}}}
+$|$ \emph{Bayesian Multilevel Modeling}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Analyzed \textbf{21,613 transactions} across \textbf{70 zip codes} with a Bayesian hierarchical framework to quantify price uncertainty at group level --- the same logic that underpins risk aggregation across portfolios.}
+  \resumeItem{Implemented multilevel Gaussian models in \textbf{R (brms)}, progressing from fully pooled to varying-intercept and varying-slope specifications with log-transformed prices and weakly informative priors.}
+  \resumeItem{Evaluated models using posterior predictive checks, MCMC diagnostics and LOO--CV (ELPD); \textbf{95\% credible intervals} on conditional effects showed that varying-slope models best capture local heterogeneity.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+\section{{\textbf{Languages}}}
+\resumeItemListStart
+  \resumeItem{\textbf{English:} Fluent (working language) \quad $|$ \quad \textbf{Hindi:} Native \quad $|$ \quad \textbf{German:} A1 completed, A2 ongoing}
+\resumeItemListEnd
+
+\end{document}

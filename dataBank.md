@@ -778,3 +778,24 @@ Academic projects demonstrate understanding of mathematical and statistical meth
 Nimesh Jitendra Bhavsar is a Data Scientist and MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma. His industry work spans enterprise RAG, Agentic AI, predictive modeling, experimentation, and AWS cost optimization, including a 15% reduction in manual processing effort and a validated projected annual cloud cost saving of approximately $1.8 million. His academic and independent projects extend into Bayesian hierarchical modeling, dynamical systems, reinforcement learning, control, simulation, and predictive analytics. He works primarily with Python, SQL, R, PyTorch, scikit-learn, XGBoost, and Bayesian modeling tools.
 
 ---
+---
+
+# 25. Planned / To-Build Projects (NOT YET BUILT — internal tracking only)
+
+## Project P1: Market Risk Reporting Dashboard with an AI Reporting Assistant
+
+**Status:** PLANNED — placed on the CV for the Uniper application (01, 24.08.2026).
+**MUST be built before or immediately after sending the application.** Build effort: 1–2 weeks.
+**Gap it covers:** Power Apps, Power Automate, DAX, semantic models, energy / market-risk domain.
+
+**Scope as claimed on the CV:**
+* Power BI report over ~26,000 hourly records of public European day-ahead electricity market data (SMARD.de / ENTSO-E Transparency Platform — both free).
+* Star-schema semantic model; DAX measures for price volatility, 95% Value-at-Risk, mark-to-market P&L.
+* SQL + Python data preparation and validation layer.
+* Power Automate flow: alert stakeholders when a risk KPI breaches its limit.
+* Power Apps canvas form: maintain the KPI limits without editing the report.
+* RAG reporting assistant over report documentation / KPI definitions (plain-language "how is this measure calculated" answers).
+
+**No performance numbers claimed** — only the record count, which must be verified when built.
+**To do:** create repo `github.com/NimeshBhavsar/<name>` and add the link to the CV once public.
+
