@@ -1,0 +1,243 @@
+%-------------------------
+% Resume in Latex
+% Author : Nimesh Bhavsar
+% Based off of: https://github.com/NimeshBhavsar/Resume
+% License : MIT
+% Tailored for: Siemens Gamesa Renewable Energy Deutschland GmbH
+%               Working Student (f/m/d) - Reliability Modelling, Wind Power / Technology
+%               Job ID 301997, Hamburg (hybrid)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{tgpagella}
+\usepackage{libertinus}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+%\usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%----------ACCENT COLOR----------
+% Siemens Energy / Siemens Gamesa petrol (best-effort match from published brand references)
+\definecolor{accent}{HTML}{009999}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.75\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\star$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Working Student --- Reliability Modelling: R Software, Data \& Statistics $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+     +49 15565785113 $|$
+     \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany (willing to relocate to Hamburg)
+\end{center}
+\vspace{-6pt}
+
+%-----------PROFILE / SUMMARY-----------
+\section{\textbf{Profile}}
+\vspace{4pt}
+\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma, where I delivered enterprise AI software for a Fortune-50 client under version control, testing and documentation. I build in \textbf{R} on both sides of this role: \textbf{R packages and R Shiny} applications for end users, and statistical modelling with \textbf{brms/tidyverse} --- most recently a component reliability package and app built on public wind-turbine SCADA and failure logs. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 12 months}, and willing to relocate to Hamburg. Working language: fluent English.}
+\vspace{4pt}
+
+%-----------SKILLS-----------
+\section{{\textbf{Skills}}}
+\resumeItemListStart
+  \resumeItem{\textbf{R \& Software Engineering:} R (tidyverse, dplyr, ggplot2, brms, rstan), \textbf{R package} development (roxygen2, testthat, R CMD check), \textbf{R Shiny}, R Markdown, pkgdown; version control (Git/GitHub, branching, code review), unit testing, documentation, modular and reproducible design (renv, GitHub Actions CI).}
+  \resumeItem{\textbf{AI-Assisted Software Development:} LLM-assisted implementation, test scaffolding and diff review; Generative AI and Large Language Models, Enterprise RAG, AI agents / agentic workflows, semantic search, embedding models, workflow automation.}
+  \resumeItem{\textbf{Data Engineering \& Pipelines:} Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, PyTorch), SQL, C++, Java; ingest--validate--transform pipelines, Parquet/CSV data layers, data quality checks, scheduled workflows (cron, Airflow DAGs), Streamlit/Plotly and Power BI reporting.}
+  \resumeItem{\textbf{Statistical Modelling \& Machine Learning:} Time-to-failure and reliability analysis (Weibull, Kaplan--Meier, hazard rates, MTBF), Bayesian hierarchical modelling (MCMC, posterior predictive checks, LOO--CV), Generalized Linear Models, regression, hypothesis testing (t-test, ANOVA, $\chi^2$), time series analysis, Monte Carlo simulation, XGBoost, Random Forest, SHAP explainability, A/B testing and experimental design.}
+\resumeItemListEnd
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+  {\href{https://drive.google.com/file/d/13RMTlsidTEFLCmQP5hAM6XNFgOWlJQT5}{\textbf{MuSigma Inc.}} }{Bengaluru, India}
+{Decision Scientist}{July 2024 - July 2025}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{Developed \textbf{enterprise RAG systems} for a Fortune-50 client, improving \textbf{retrieval accuracy by 40\%} through optimized embedding strategies, semantic search and context orchestration, working directly with end users to turn their requirements into a working application.}
+    \resumeItem{Developed \textbf{Agentic AI} workflows for automated document parsing and intelligent information extraction using specialized LLM agents, \textbf{reducing manual processing effort by 15\%} and improving operational efficiency.}
+    \resumeItem{Conducted \textbf{A/B testing} on embedding models and context windowing strategies, evaluating each variant statistically to reduce hallucinations and improve factual consistency in enterprise-scale LLM applications.}
+    \resumeItem{Designed and optimized a \textbf{predictive customer churn model} using PyTorch and XGBoost, outperforming existing benchmark models through advanced feature engineering and model tuning.}
+    \resumeItem{Optimized AWS cloud data storage through an efficient storage tiering algorithm, delivering a validated projected annual cost saving of \textbf{\$1,8 Million}.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+      {\href{https://drive.google.com/file/d/1oS7I4k1XaF4DJGlxWAaO4AW0KdHwUh75}{\textcolor{black}{Technical University Dortmund} }}
+        {Dortmund, NRW, Germany}
+      {Master of Science in Data Science, Current Grade: 2,1} {October 2025- Present}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Credits Completed:} 32 \quad $|$ \quad Enrolled throughout the intended working-student period.}
+      \resumeItem{\textbf{Relevant Coursework}: Applied Bayesian Data Analysis, Monte Carlo Simulation, Industrial Data Science, Data Science for Dynamic Systems, Deep Learning}
+      \resumeItemListEnd
+  \resumeSubheading
+      {\textcolor{black}{Dr. D. Y. Patil University, Pune}}
+        {Pune, India}
+      {Master of Business Administration in AI and ML, CGPA: 9,12/10} {2024 - 2026}
+\resumeSubheading
+{\href{https://drive.google.com/file/d/1uhJKJk_aMCdEQaJ_YYWTfzUEIzZYQHqD}{\textcolor{black}{Vellore Institute of Technology}}}
+  {Vellore, India}
+  {Bachelor of Technology in Computer Science, CGPA: 8,00/10}{September 2020- May 2024}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework: } Programming for Data Science, Database Management, Artificial Intelligence, Natural Language Processing, Social and Information Networks}
+    \resumeItem{\textbf{Achievement \& Leadership:} Special Achiever award for winning 1st position in an international event organised by \textbf{NASA}; \href{https://drive.google.com/file/d/1NDBjCSFyY7hazB7o_EQTSosphDYL6pyY}{President, SAE Team Infinix (Official NASA HERC Team)}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{\textbf{Selected Projects}}
+
+\resumeSubHeadingListStart
+\vspace{4pt}
+\resumeProjectHeading{
+\textbf{\textcolor{accent}{turbinerel --- Wind Turbine Fleet Reliability Explorer}}
+$|$ \emph{R Package \& R Shiny Application}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built \textbf{turbinerel}, an \textbf{R package} that turns public wind-farm SCADA and maintenance/failure logs into component-level reliability estimates --- \textbf{Weibull and Kaplan--Meier} time-to-failure fits, hazard curves, failure rates and MTBF per component --- documented with roxygen2 and covered by \textbf{testthat} unit tests and R CMD check in GitHub Actions.}
+  \resumeItem{Wrapped the package in an \textbf{R Shiny} application so a reliability engineer can select a component, compare survival and hazard curves across turbines, and test maintenance-interval scenarios against expected downtime --- iterating the interface on user feedback rather than shipping the model as a script.}
+  \resumeItem{Structured the codebase as separated ingest, validation, modelling and UI layers with a reproducible \textbf{tidyverse} data pipeline and cached Parquet outputs, so each layer is independently testable and the statistical model can be swapped without touching the app.}
+  \resumeItem{Developed the package \textbf{AI-assisted} (specification-first prompting, generated test scaffolds, reviewed diffs) and published a \textbf{pkgdown} reference site with worked examples for end users.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/ABDA_Project_Kings_County_Dataset}{\textcolor{accent}{Neighborhood Heterogeneity in Housing Prices}}}
+$|$ \emph{Bayesian Multilevel Modelling in R}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Analyzed \textbf{21,613 transactions} across \textbf{70 groups} with a Bayesian hierarchical framework in \textbf{R (brms/rstan)}, progressing from fully pooled to varying-intercept and varying-slope specifications with weakly informative priors.}
+  \resumeItem{Evaluated models with posterior predictive checks, residual and \textbf{MCMC diagnostics} and \textbf{LOO--CV (ELPD)}; 95\% credible intervals on conditional effects showed that varying-slope models best capture group-level heterogeneity --- the same partial-pooling logic that lets estimates be borrowed across populations with sparse observations.}
+  \resumeItem{Documented the full analysis reproducibly in \textbf{R Markdown}, from data preparation through model comparison to the reported conclusion.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Energy-Operations-Forecast}{\textcolor{accent}{Energy Operations Forecast}}}
+$|$ \emph{Energy Market Data Pipeline \& Decision App}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built an end-to-end data pipeline over \textbf{9,651 half-hourly records} of price, demand and weather across three electricity-market regions, with engineered lag and rolling features, producing a 7-day forward price and demand profile per region.}
+  \resumeItem{Delivered the output as a five-page interactive dashboard, typed flat files for scheduled BI refresh, and \textbf{automated weekly delivery} via cron (Airflow DAG included) --- one pipeline serving three different user groups.}
+  \resumeItem{Isolated the forecast generator behind a swappable interface so a trained statistical model can replace the rule-based baseline without changing the pipeline, app or delivery layers.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/DS4DS-Unknown-Ordinary-Differential-Equation}{\textcolor{accent}{Learning Unknown Dynamical Systems via SINDy}}}
+$|$ \emph{Sparse Identification of Nonlinear Dynamics}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Recovered the governing equations of an unknown 2D nonlinear system from \textbf{200 noisy trajectories} using numerical derivative estimation, nonlinear library construction and \textbf{sparse regression (LASSO)}.}
+  \resumeItem{Validated the learned model by forward simulation on unseen initial conditions (\textbf{MSE} $2.9 \times 10^{-4}$ over a 100-step horizon), producing an interpretable physical model rather than a black box.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+\section{{\textbf{Languages}}}
+\resumeItemListStart
+  \resumeItem{\textbf{English:} Fluent (working language) \quad $|$ \quad \textbf{Hindi:} Native \quad $|$ \quad \textbf{German:} A1 completed, A2 ongoing}
+\resumeItemListEnd
+
+\end{document}

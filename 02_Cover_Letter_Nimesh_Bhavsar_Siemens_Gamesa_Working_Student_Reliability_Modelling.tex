@@ -1,0 +1,98 @@
+%-------------------------
+% Cover Letter in Latex
+% Author : Nimesh Bhavsar
+% Tailored for: Siemens Gamesa Renewable Energy Deutschland GmbH
+%               Working Student (f/m/d) - Reliability Modelling, Wind Power / Technology
+%               Job ID 301997, Hamburg (hybrid)
+%
+% TODO before sending: confirm the Hamburg street address of Siemens Gamesa
+%       Renewable Energy Deutschland GmbH and replace the placeholder line below.
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage{parskip}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+\usepackage[sfdefault]{roboto}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------ACCENT COLOR----------
+% Siemens Energy / Siemens Gamesa petrol (best-effort match from published brand references)
+\definecolor{accent}{HTML}{009999}
+
+% Margins - matched to the CV
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedright
+\pagestyle{empty}
+\pdfgentounicode=1
+
+\begin{document}
+
+%----------SENDER----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Working Student --- Reliability Modelling: R Software, Data \& Statistics $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+    {\small
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+    +49 15565785113 $|$
+    \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany}
+\end{center}
+
+\vspace{2pt}
+{\color{accent}\hrule height 1pt}
+\vspace{16pt}
+
+%----------RECIPIENT----------
+{\small
+Siemens Gamesa Renewable Energy Deutschland GmbH\\
+Wind Power --- Technology, Reliability Modelling\\
+Recruiting\\
+% --- placeholder: street address not verified, please confirm before sending ---
+Hamburg\\
+Germany
+}
+
+\vspace{14pt}
+
+\hfill {\small Dortmund, 25.08.2026}
+
+\vspace{14pt}
+
+%----------SUBJECT----------
+\textbf{Application: Working Student (f/m/d), Reliability Modelling --- Job ID 301997, Hamburg}
+
+\vspace{10pt}
+
+Dear Hiring Team,
+
+\vspace{6pt}
+
+the closest thing I have built to your team's work is \textbf{turbinerel}: an R package that fits Weibull and Kaplan--Meier time-to-failure models to public wind-farm SCADA and maintenance logs, wrapped in an R Shiny app where an engineer picks a component, compares hazard curves across turbines and tests a maintenance interval against expected downtime.
+
+Before my MSc I spent a year at Mu Sigma as a Decision Scientist, building enterprise RAG systems and agentic LLM workflows for a Fortune-50 client --- real software under version control, with tests and documentation, shaped by end-user feedback rather than handed over as a notebook. That work cut manual document processing effort by 15\%. On the statistical side, my Bayesian multilevel modelling in R (brms) over 21,613 records --- posterior predictive checks, MCMC diagnostics, LOO--CV --- is the partial-pooling logic that makes fleet-level estimates possible when individual components fail rarely.
+
+What makes this role attractive is that reliability is where wind economics is decided: a component that fails early offshore costs not a part but a vessel and a weather window. Turning maintenance data into software engineers actually open on a Monday is a more useful place to sit than a model that ends in a report. I have worked in the energy domain once already, building a price and demand pipeline for an electricity market with automated weekly delivery.
+
+I am enrolled in the MSc Data Science at TU Dortmund and available 20 hours per week --- more in the lecture-free period --- starting immediately for at least 12 months. I am willing to relocate to Hamburg for the on-site days. My working language is English; my German is A1, with A2 in progress.
+
+\vspace{10pt}
+
+Kind regards,
+
+\vspace{18pt}
+
+Nimesh Jitendra Bhavsar
+
+\end{document}

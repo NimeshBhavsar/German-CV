@@ -124,66 +124,77 @@ Keep all chat analysis under ~400 words total — spend the effort on the docume
 NA
 
 ### Job description:
-Working Student Power BI and AI Expert / Market Risk & Finance Reporting (f/m/d)
-Location: Düsseldorf, North Rhine-Westphalia, Germany
-Our Reporting Power Team is looking for YOU!
+Siemens Gamesa Renewable Energy
+Together, we are committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. As a leading player in the wind industry and manufacturer of wind turbines, we are passionate about driving the energy transition and providing innovative solutions that meet the growing energy demand of the global community.
 
-We are Uniper
+Learn more about Siemens Gamesa
 
-At Uniper, we are pro-actively transforming the world of energy whilst at the same time ensuring security of energy supply. As an internationally operating company, we work in very diverse teams with the greatest possible working time flexibility for our employees. Our corporate culture is characterized by equal opportunities, mutual appreciation, and respect. With us, you will be able to develop new business models, work on technological solutions for a modern, sustainable, and future-oriented energy supply as well as pro-actively help to shape changes. Interested? Then we will look forward to meeting you!
+Working Student (f/m/d)
+About the Role
+Job ID 
+301997
+Location
+Germany
+ 
+Hamburg
+ 
+Hamburg
+Remote vs. Office 
+Hybrid (Remote/Office)
+Company 
+Siemens Gamesa Renewable Energy Deutschland GmbH
+Organization 
+Wind Power
+Business Unit 
+Technology
+Full / Part time 
+Part-time
+Experience Level 
+Student / Intern / Apprentice
+A Snapshot of your Day
 
-Your responsibilities
-Support operational tasks for Market Risk & Aggregated Reporting.
-Assist the team in designing, prototyping, building, and operating state-of-the-art interactive and informative reports and dashboards for Market Risk & Aggregated & Regulatory Reporting on the Microsoft Power BI platform.
-Act as a sparring partner for colleagues on topics related to the Microsoft Power Platform, especially Power BI, Power Apps, Power Automate, and related technologies.
-Provide support and expertise in the fields of digitalization, data analytics, artificial intelligence, and digital tools to internal stakeholders within the business area.
-Support the identification, evaluation, and implementation of Artificial Intelligence (AI) and automation use cases within Market Risk & Aggregated & Regulatory Reporting.
-Assist in the design, development, testing, and deployment of AI-powered solutions, including AI agents, copilot solutions, intelligent assistants, chatbots, and workflow automation tools.
-Contribute to the development of proof-of-concepts and prototypes leveraging Generative AI, Large Language Models (LLMs), Microsoft Copilot Studio, Azure AI Services, Microsoft Fabric, and other emerging AI technologies.
-Support the integration of AI-driven capabilities into reporting, analytics, and business processes to improve operational efficiency, data accessibility, and decision-making.
-Collaborate with business stakeholders to identify opportunities for process optimization through AI, automation, advanced analytics, and digital transformation initiatives.
-Assist in the development and maintenance of AI-enabled knowledge management, self-service reporting, and intelligent business support solutions.
-Stay informed about emerging trends and best practices in AI, data analytics, reporting technologies, and digital transformation, proactively bringing innovative ideas to the team.
-Help the team with internal stakeholder communication and, from time to time, with administrative and project-related tasks.
-Your profile
-Student in Economics, Finance, Accounting, Business Administration, Information Technology, Business Informatics, Computer Science, Mathematics, Data Science, Artificial Intelligence, or a related field.
-Practical work experience with Microsoft Office and the Microsoft Power Platform ecosystem, especially Power BI, Power Apps, Power Automate, and SQL coding, is a must.
-Strong affinity for Information Technology, Data Analytics, Data Science, and Artificial Intelligence in a business environment.
-Proven knowledge of enterprise data platforms and cloud technologies, such as Oracle, Snowflake, Microsoft Azure, Microsoft Fabric, and related technologies.
-Experience with data modelling, reporting, and programming languages such as SQL, DAX, Python, and other analytics or automation frameworks.
-Hands-on experience with modern AI technologies, including Generative AI, Large Language Models (LLMs), AI assistants, copilots, and intelligent automation solutions.
-Experience designing, developing, configuring, or deploying AI-powered solutions such as AI agents, chatbots, retrieval-augmented generation (RAG) applications, workflow automation solutions, or agentic AI systems is highly desirable.
-Knowledge of Microsoft AI technologies such as Microsoft Copilot Studio, Azure AI Foundry, Azure OpenAI Services, AI Builder, and Power Platform AI capabilities is considered a strong advantage.
-Interest in leveraging AI and automation to improve business processes, reporting efficiencies, decision-making, and operational excellence.
-Passionate about operational excellence, agile ways of working, digital transformation, innovation, and continuous improvement.
-Strong analytical and problem-solving skills combined with good stakeholder and process management capabilities.
-Proactive mindset with the ability to collaborate effectively in diverse and international environments.
-High personal responsibility, flexibility, resilience, and a positive attitude.
-Excellent communication skills in English are required; German language skills are a plus.
-Availability for at least 6 months; ideally for 12 months or longer.
-Nice-to-Have (Recommended)
+Join our Reliability Modelling team and help shape the software, data, and statistical foundations behind the reliability of some of the world's largest wind turbines. 
 
-Experience with Microsoft Copilot Studio, Microsoft Fabric, Azure AI Foundry, Azure OpenAI, Semantic Models, and Power BI governance.
-Experience building AI agents, copilots, or business automation solutions using low-code/no-code and pro-code technologies.
-Exposure to Energy Trading, Market Risk, Regulatory Reporting, or Financial Risk Management environments.
+In this role, you will develop and improve R-based software packages, user-facing applications, and data pipelines that support engineering and business decisions across Siemens Gamesa. Working closely with engineers, data providers, and end users, you will transform complex reliability and maintenance data into software apps that create real business value. 
+Depending on your interests and strengths, you can deepen your expertise in software engineering, data engineering, or statistical modelling and machine learning. Your work will directly support efforts to improve turbine reliability, optimize maintenance strategies, and reduce costs across our fleet. 
+You will join a collaborative team with a strong feedback culture, giving you opportunities to rapidly grow your technical skills while contributing to the transition toward sustainable energy. 
 
-Job ID:
+How You'll Make an Impact
 
-89453
+Develop and enhance software applications that support technical and business decision-making across the organization. 
+Build and maintain R packages, data pipelines, and analytical tools based on R shiny.  
+Collaborate closely with users to understand their needs, gather feedback, and continuously improve our software solutions. 
+Improve the quality, accessibility, and scalability of our data and software ecosystem, enabling future innovations. 
+Apply data-driven approaches to improve the reliability and maintenance of critical wind turbine components. 
+Contribute directly to Siemens Energy's mission of advancing sustainable and reliable renewable energy generation. 
+What You Bring
 
-Location:
+You are currently pursuing a Bachelor's or Master's degree in Mathematics, Statistics, Physics, Computer Science, Data Science, or another highly quantitative field. 
+You have experience with AI-assisted software development in R or another programming language, including version control, testing, and documentation. 
+You have an eye for detail and the ability to structure, modularize and simplify complex technical problems. 
+Your user-focused mindset allows you to translate requirements into practical technical solutions. 
+You know and apply clean, maintainable, and collaborative software development practices. 
+You have strong written and verbal communication skills in English. 
+You have a passion for technology and a desire to contribute to the renewable energy transition. 
+Who is Siemens Gamesa? 
 
-Düsseldorf, Germany
-Type of contract:
+Siemens Gamesa is part of Siemens Energy, a global leader in energy technology with a rich legacy of innovation spanning over 150 years. Together, we are committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. As a leading player in the wind industry and manufacturer of wind turbines, we are passionate about driving the energy transition and providing innovative solutions that meet the growing energy demand of the global community. At Siemens Gamesa, we are constantly seeking talented individuals to join our team and support our focus on energy transformation.
 
-Fixed-term
+Our Commitment to Diversity 
 
-Working model:
 
-Hybrid, Fixed-term
+Lucky for us, we are not all the same. Through diversity we generate power. We run on inclusion and our combined creative energy is fueled by over 130 nationalities. Siemens Energy celebrates character – no matter what ethnic background, gender, age, religion, identity, or disability. We energize society, all of society, and we do not discriminate based on our differences.
 
-Start date:
-immediately
+Rewards/Benefits
+
+Become a part of our mission for sustainability: Clean energy for generations to come
+A global team of diverse colleagues who share passion for renewable energy
+Trust and empowerment to make your own ideas reality
+Flexible working hours as well as home-office
+Local benefits such as subsided lunch and public transport tickets, employee discounts and much more
+Exciting insights into an international company
+Lay the foundation for your career with us
+Severely disabled applicants are encouraged to reach out to us. We have inclusive recruiting processes specifically for severely disabled persons in Germany and we do our utmost to tailor working spaces to suit your individual needs. In cases of severe disability, applicants who are equally qualified will be given preferential consideration
 
 ### Current CV:
 ./main.tex

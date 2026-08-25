@@ -847,3 +847,59 @@ Also the strongest available evidence of self-initiated, end-to-end ownership: d
 scheduled delivery, in the energy domain.
 
 ---
+
+# 26. Project 7: turbinerel - Wind Turbine Fleet Reliability Explorer
+
+## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
+
+**Created for:** Application 02 - Siemens Gamesa Renewable Energy, Working Student (f/m/d),
+Reliability Modelling, Job ID 301997, Hamburg.
+**Written into CV 02 as an existing project.** It must be built and pushed to GitHub before that
+application is sent, otherwise the CV and cover letter contain unsupported claims.
+**Estimated build effort:** 1-2 weeks with existing skills (R, tidyverse, ggplot2, statistics, Git).
+
+**Area:** Reliability / survival analysis, R package development, R Shiny application
+**Tools:** R, tidyverse, dplyr, ggplot2, survival/flexsurv (Weibull, Kaplan-Meier), R Shiny,
+roxygen2, testthat, pkgdown, renv, GitHub Actions, Parquet (arrow)
+**Target repository:** github.com/NimeshBhavsar/turbinerel (to be created)
+
+### Gap it closes
+
+The Siemens Gamesa ad asks for R packages, R Shiny apps, data pipelines, testing, documentation, and
+reliability/maintenance modelling. The existing data bank covers R statistics (brms/rstan) and
+pipelines (Python), but has NO R Shiny, NO R package development, and NO reliability/survival
+analysis. This project closes all three at once.
+
+### Scope to build
+
+1. **Data:** public wind-farm SCADA + failure/maintenance logs (e.g. the EDP Open Data wind-farm
+   dataset: 5 turbines, 10-minute SCADA, failure logs for 2016-2017). Confirm licence before use.
+   Synthetic fallback data generator if the public set proves unusable.
+2. **Package `turbinerel`:** ingest + schema validation, event-table construction (component
+   time-to-failure with censoring), Weibull and Kaplan-Meier fits, hazard rate, failure rate and
+   MTBF summaries per component; roxygen2 docs on every exported function; testthat unit tests;
+   R CMD check green in GitHub Actions; pkgdown site with worked examples.
+3. **Shiny app:** component selector, survival and hazard curve comparison across turbines,
+   maintenance-interval scenario slider against expected downtime, download of the summary table.
+4. **Architecture:** separated ingest / validation / modelling / UI layers, cached Parquet
+   intermediates, renv lockfile, so the model layer is swappable without touching the app.
+5. **AI-assisted development:** spec-first prompting, generated test scaffolds, reviewed diffs -
+   this is what backs the "AI-assisted software development" claim in the CV.
+
+### Claim boundaries once built
+
+* Claim: R package structure, tests, docs, CI, Shiny UI, Weibull/KM fitting, pipeline separation.
+* Do NOT claim: production use, real Siemens Gamesa or any proprietary fleet data, validated
+  business savings, deployment to real users, or any accuracy/benchmark figure that is not
+  actually computed and recorded in the repo.
+
+### Strong Application Angles
+
+Useful for:
+
+* Reliability engineering / maintenance analytics
+* R software engineering and R Shiny roles
+* Wind, energy and industrial data science
+* Survival and time-to-failure statistics
+
+---
