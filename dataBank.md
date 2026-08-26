@@ -903,3 +903,60 @@ Useful for:
 * Survival and time-to-failure statistics
 
 ---
+
+# 27. Project 8: Accommodation Content Quality Explorer
+
+## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
+
+**Created for:** Application 03 - trivago N.V., Working Student Data Science,
+Content Data Science (Insights) team, Dusseldorf.
+**Written into CV 03 and Cover Letter 03 as an existing project.** It must be built and pushed to
+GitHub before that application is sent, otherwise both documents contain unsupported claims.
+**Estimated build effort:** 1-2 weeks with existing skills (Python, Pandas, SQL, Jupyter, Streamlit).
+
+**Area:** Content data quality, KPI definition, dashboarding, LLM-assisted text normalisation
+**Tools:** Python, Pandas, SQL (DuckDB or SQLite), Jupyter Notebooks, Streamlit/Plotly, an LLM API
+**Target repository:** github.com/NimeshBhavsar/accommodation-content-quality (to be created)
+
+### Gap it closes
+
+The trivago ad is about content data quality, hotel and location data, KPI measurement and
+dashboards, plus AI tools used with guardrails. The data bank covers Python/Pandas/SQL, dashboards
+and LLM work, but has NO data-quality-as-a-product project and NO location/listings content work.
+This closes all of it in one project, in trivago's own domain.
+
+### Scope to build
+
+1. **Data:** public accommodation-listing data for three European cities (e.g. Inside Airbnb
+   city exports - free, includes lat/long, price, amenities, free-text descriptions, host data).
+   Confirm licence and attribution before publishing.
+2. **Quality KPIs:** field completeness per content field; coordinates falling outside the
+   claimed city boundary; exact and near-duplicate listings; price and capacity outliers.
+   Each expressed as a defect rate that can be tracked over time and by city.
+3. **Dashboard:** Streamlit app - headline quality score, defect rate by city and by field,
+   trend view, drill-through to the offending records.
+4. **LLM step:** normalise free-text amenity strings into a controlled vocabulary and flag
+   internally inconsistent listings; review a manual sample before trusting the labels.
+5. **Engineering:** quality checks factored into a reusable, tested module so a new city dataset
+   can be onboarded without rewriting the analysis; Jupyter notebooks for the narrative analysis.
+
+### Claim boundaries once built
+
+* Claim: the KPI definitions, the dashboard, the LLM normalisation with human review, the
+  reusable check module, and the actual record counts once they exist.
+* Do NOT claim: real hotel/booking-site data, any accuracy or precision figure not actually
+  computed and recorded in the repo, production use, or business impact.
+* The CV deliberately states NO record counts for this project - add real numbers only after
+  the build.
+
+### Strong Application Angles
+
+Useful for:
+
+* Data quality / data governance roles
+* Content, marketplace and listings analytics
+* Travel, e-commerce and platform data science
+* BI and KPI reporting
+* Entry-level data science / working student analytics roles
+
+---

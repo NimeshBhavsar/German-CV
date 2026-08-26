@@ -124,80 +124,118 @@ Keep all chat analysis under ~400 words total — spend the effort on the docume
 NA
 
 ### Job description:
-Siemens Gamesa Renewable Energy
-Together, we are committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. As a leading player in the wind industry and manufacturer of wind turbines, we are passionate about driving the energy transition and providing innovative solutions that meet the growing energy demand of the global community.
 
-Learn more about Siemens Gamesa
+When travelers are searching for a hotel, we want the obvious choice to be trivago! By comparing prices from major booking sites, we're making it easy for people to find hotels they want at a price they'll love. In the lively city of Düsseldorf, we seize opportunities to learn everyday, innovate, and make an enduring mark on the travel industry. A career at trivago is a journey designed for people who crave continuous development and want to thrive in a high-performing team. Here you will find those who aren't afraid of change but rather embrace it, turning every challenge into a pathway for growth. Join trivago, work with a great team, and grow with us!
 
-Working Student (f/m/d)
-About the Role
-Job ID 
-301997
-Location
-Germany
+Join us in making a difference
+Are you a self-motivated and detail-oriented individual with a passion for data? Our Content Data Science (Insights) team builds innovative solutions that make hotel discovery engaging for millions of travelers worldwide — helping them make fast and informed decisions on where to stay. We're looking for a dynamic team player with an analytical mindset and a practical business sense to support data analysis and entry-level data science work across impactful projects. At trivago, you'll be part of a team that holds high standards and genuinely invests in your growth — we believe the best results come from people who feel supported to do their best work. If you're ready to apply your skills to real-world challenges and grow alongside experienced data scientists, product managers, and engineers, we'd love to hear from you. Apply today!
+
+
+Get an inside look at data science at trivago:
+
+
+How you’ll make an impact:
+Support product managers by preparing business analyses and project documentation.
+Apply your analytical and data science skills to explore our data and deliver meaningful insights.
+Collaborate with engineers and analysts to improve processes and better measure key performance indicators.
+Explore and analyse hotel and location data to uncover patterns and surface meaningful insights that inform product decisions.
+Build and maintain dashboards to measure, monitor, and communicate the quality and performance of our content data.
+What you will learn:
+How data and our business impact the travel industry.
+How to sharpen your time management and organisational skills.
+How a data-driven company works internally and how decisions are made.
+How to contribute and work closely with a team of experienced developers, data scientists, and product managers.
+How to collaborate effectively within a dynamic and international team.
+What you'll need to thrive:
+Familiarity with Python, Pandas, and Jupyter Notebooks, along with working knowledge of SQL.
+Strong communication skills and a sharp attention to detail — you can spot inconsistencies in data and turn them into improvement points.
+A genuine learning mindset — you approach challenges with curiosity, actively seek feedback, and are eager to grow through hands-on experience.
+A performance mindset — you take ownership of your work, set clear goals for yourself, and follow through with determination.
+An open and curious mindset toward AI tools and automation — you see AI as a force multiplier for how data science and analytics can operate at scale, and you're excited to develop alongside evolving technologies, engaging with it thoughtfully and with the right guardrails.
+Currently enrolled at a German university (Immatrikulationsbescheinigung required).
  
-Hamburg
+Not ticking every box? We still want to hear from you. Apply, tell us what motivates you, and you could be a great match—now or in the future. Your application does not need to include a photo.
+This is the recruitment process that you can expect for this role (subject to modifications):
+
+Hireflix: One-way video interview
+Screening call – Recruiter / HM
+Technical Interview with live coding exercise with the team
+Interview with stakeholders
  
-Hamburg
-Remote vs. Office 
-Hybrid (Remote/Office)
-Company 
-Siemens Gamesa Renewable Energy Deutschland GmbH
-Organization 
-Wind Power
-Business Unit 
-Technology
-Full / Part time 
-Part-time
-Experience Level 
-Student / Intern / Apprentice
-A Snapshot of your Day
 
-Join our Reliability Modelling team and help shape the software, data, and statistical foundations behind the reliability of some of the world's largest wind turbines. 
+What you can look forward to:
+At trivago, you'll work with petabytes of real travel data, modern ML infrastructure, and a team that values technical depth and continuous learning — here's what else you can expect:
+Real scale, real ownership.
+You'll work with petabytes of live travel data in production systems — and because our teams are lean, your scope is meaningful from day one.
+Work that sits at the core of the product.
+DS&A at trivago is not a support function: your models and analyses directly shape the marketplace outcomes that matter to travelers and to the business.
+Measured on impact, not sophistication.
+You own your work end-to-end and are evaluated on the outcomes you drive — not on the complexity of the methodology behind them.
+As you grow, so do we.
+This is why at trivago, we prioritize your development, offer personalized coaching through Nilo, and provide workshops, educational meetups, conferences, free online learning courses, and access to a fully-equipped campus library.
+Enjoy your office days.
+Use your daily canteen budget to share lunch with colleagues in our canteen, help yourself to complimentary snacks and drinks in our kitchens, choose from a variety of fitness options with our on-site gym, sports classes, and Urban Sports Club membership, and enjoy the comfort of ergonomic desks and focused work areas.
+Life happens.
+We offer self-determined vacation (with a minimum of 25 vacation days), flexible working hours, up to 2 work from home days weekly. Additionally you can work remotely from a different location, within Germany or selected countries abroad for up to 20 days per year. You also get free access to the Heycare platform for personalized nanny assistance, and an on-campus kids room.
 
-In this role, you will develop and improve R-based software packages, user-facing applications, and data pipelines that support engineering and business decisions across Siemens Gamesa. Working closely with engineers, data providers, and end users, you will transform complex reliability and maintenance data into software apps that create real business value. 
-Depending on your interests and strengths, you can deepen your expertise in software engineering, data engineering, or statistical modelling and machine learning. Your work will directly support efforts to improve turbine reliability, optimize maintenance strategies, and reduce costs across our fleet. 
-You will join a collaborative team with a strong feedback culture, giving you opportunities to rapidly grow your technical skills while contributing to the transition toward sustainable energy. 
-
-How You'll Make an Impact
-
-Develop and enhance software applications that support technical and business decision-making across the organization. 
-Build and maintain R packages, data pipelines, and analytical tools based on R shiny.  
-Collaborate closely with users to understand their needs, gather feedback, and continuously improve our software solutions. 
-Improve the quality, accessibility, and scalability of our data and software ecosystem, enabling future innovations. 
-Apply data-driven approaches to improve the reliability and maintenance of critical wind turbine components. 
-Contribute directly to Siemens Energy's mission of advancing sustainable and reliable renewable energy generation. 
-What You Bring
-
-You are currently pursuing a Bachelor's or Master's degree in Mathematics, Statistics, Physics, Computer Science, Data Science, or another highly quantitative field. 
-You have experience with AI-assisted software development in R or another programming language, including version control, testing, and documentation. 
-You have an eye for detail and the ability to structure, modularize and simplify complex technical problems. 
-Your user-focused mindset allows you to translate requirements into practical technical solutions. 
-You know and apply clean, maintainable, and collaborative software development practices. 
-You have strong written and verbal communication skills in English. 
-You have a passion for technology and a desire to contribute to the renewable energy transition. 
-Who is Siemens Gamesa? 
-
-Siemens Gamesa is part of Siemens Energy, a global leader in energy technology with a rich legacy of innovation spanning over 150 years. Together, we are committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. As a leading player in the wind industry and manufacturer of wind turbines, we are passionate about driving the energy transition and providing innovative solutions that meet the growing energy demand of the global community. At Siemens Gamesa, we are constantly seeking talented individuals to join our team and support our focus on energy transformation.
-
-Our Commitment to Diversity 
-
-
-Lucky for us, we are not all the same. Through diversity we generate power. We run on inclusion and our combined creative energy is fueled by over 130 nationalities. Siemens Energy celebrates character – no matter what ethnic background, gender, age, religion, identity, or disability. We energize society, all of society, and we do not discriminate based on our differences.
-
-Rewards/Benefits
-
-Become a part of our mission for sustainability: Clean energy for generations to come
-A global team of diverse colleagues who share passion for renewable energy
-Trust and empowerment to make your own ideas reality
-Flexible working hours as well as home-office
-Local benefits such as subsided lunch and public transport tickets, employee discounts and much more
-Exciting insights into an international company
-Lay the foundation for your career with us
-Severely disabled applicants are encouraged to reach out to us. We have inclusive recruiting processes specifically for severely disabled persons in Germany and we do our utmost to tailor working spaces to suit your individual needs. In cases of severe disability, applicants who are equally qualified will be given preferential consideration
+Thank you for considering a career at trivago! Our commitment to fostering an inclusive and enriching environment for all talents is at the heart of what we do. We understand that embarking on a new job opportunity is a blend of excitement and curiosity. Should any questions arise before you apply, feel free to reach out to us at joinus@trivago.com. Join us in our mission to make a positive impact on global travel, we look forward to your application!
 
 ### Current CV:
 ./main.tex
+
+### QnA:
+Answer the following questions to be filled in to the application documents and save it as a text file. If you don't know the answer, leave it blank and I will ask you.
+First Name*
+Last Name*
+Email*
+Phone
+Country*
+
+Phone*
+Location (City)*
+Locate me
+Resume/CV*
+AttachNo file chosen
+Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+
+Cover Letter
+AttachNo file chosen
+Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+
+What excites you the most about this role?*
+
+In which German university are you currently enrolled in, and what is your expected graduation date?*
+Our hybrid model requires students to work from the office 2 days per week. Can you commute to Düsseldorf?*
+Select...
+
+How many days did you already work this year? (only for permit holders)
+What is your hourly wage expectation (in EUR) for this role?*
+What is your earliest possible start date for this role? (please use DD/MM/YYYY format)*
+Which of the following most accurately describe you?*
+Select...
+
+We foster an inclusive workplace that harnesses diverse perspectives to drive innovation and create a product that resonates widely. Your response will be used to help us identify areas of improvement in our process, and will not be used in the hiring decision.
+
+Which language(s) can you write and speak fluently?*
+Select...
+
+Your Citizenship(s) (select all that apply)*
+Select...
+
+Website or other relevant links (e.g. www.trivago.com; https://company.trivago.com)
+Any additional documents you want to share with us? (University Certificate, Portfolio, etc)
+AttachNo file chosen
+Accepted file types: pdf, doc, docx, txt, rtf
+
+How did you hear about us?*
+Select...
+
+Stay in the know! *
+Select...
+
+
 
 ### Candidate Data Bank:
 dataBank.md

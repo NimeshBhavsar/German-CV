@@ -1,0 +1,247 @@
+%-------------------------
+% Resume in Latex
+% Author : Nimesh Bhavsar
+% Based off of: https://github.com/NimeshBhavsar/Resume
+% License : MIT
+% Tailored for: trivago N.V. - Working Student, Data Science
+%               Content Data Science (Insights) team, Dusseldorf
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{tgpagella}
+\usepackage{libertinus}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+%\usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%----------ACCENT COLOR----------
+% trivago blue (best-effort match from published brand-color references)
+\definecolor{accent}{HTML}{007DB0}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.75\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\star$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Working Student --- Data Science \& Insights: Python, SQL \& Dashboards $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+     +49 15565785113 $|$
+     \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany
+\end{center}
+\vspace{-6pt}
+
+%-----------PROFILE / SUMMARY-----------
+\section{\textbf{Profile}}
+\vspace{4pt}
+\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma. I work daily in \textbf{Python (Pandas, Jupyter Notebooks)} and \textbf{SQL}, build \textbf{dashboards} that make data-quality and performance \textbf{KPIs} visible to non-technical stakeholders, and use \textbf{AI tools} as a force multiplier with human review --- most recently a content-quality explorer that profiles public accommodation listings for missing fields, invalid coordinates and duplicate records. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 6 months}; based in Dortmund, about one hour from D\"usseldorf for the two office days.}
+\vspace{4pt}
+
+%-----------SKILLS-----------
+\section{{\textbf{Skills}}}
+\resumeItemListStart
+  \resumeItem{\textbf{Data Analysis \& Programming:} \textbf{Python} (\textbf{Pandas}, NumPy, \textbf{Jupyter Notebooks}, scikit-learn, statsmodels), \textbf{SQL}, R (tidyverse, dplyr, ggplot2); data cleaning and validation, data quality checks, exploratory data analysis, feature engineering.}
+  \resumeItem{\textbf{Dashboards \& Reporting:} Power BI, Tableau, Streamlit, Plotly, Matplotlib/Seaborn, Excel; \textbf{KPI} definition and monitoring, dashboard design for business audiences, scheduled and automated report delivery, written analysis and project documentation.}
+  \resumeItem{\textbf{AI Tools \& Automation:} Generative AI, Large Language Models (LLMs), Enterprise RAG, AI agents / agentic workflows, LLM-assisted analysis and coding with human review, semantic search, workflow automation (cron, Airflow DAGs).}
+  \resumeItem{\textbf{Statistics \& Machine Learning:} A/B testing and experimental design, hypothesis testing (t-test, ANOVA, $\chi^2$), regression analysis, Bayesian hierarchical modelling, time series analysis, XGBoost, Random Forest, SHAP explainability.}
+  \resumeItem{\textbf{Tools \& Ways of Working:} Git/GitHub (branching, code review), VS Code, R Markdown, LaTeX, AWS; reproducible analysis, documentation, working from stakeholder feedback.}
+\resumeItemListEnd
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+  {\href{https://drive.google.com/file/d/13RMTlsidTEFLCmQP5hAM6XNFgOWlJQT5}{\textbf{MuSigma Inc.}} }{Bengaluru, India}
+{Decision Scientist}{July 2024 - July 2025}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{Developed \textbf{Agentic AI} workflows for automated document parsing and intelligent information extraction using specialized LLM agents, \textbf{reducing manual processing effort by 15\%} --- AI applied to work analysts would otherwise do by hand.}
+    \resumeItem{Developed \textbf{enterprise RAG systems} for a Fortune-50 client, improving \textbf{retrieval accuracy by 40\%} through optimized embedding strategies, semantic search and context orchestration, working directly with end users to turn their requirements into a working application.}
+    \resumeItem{Conducted \textbf{A/B testing} on embedding models and context windowing strategies, evaluating each variant statistically to reduce hallucinations and improve factual consistency --- the guardrail that decides whether an AI output can be trusted in production.}
+    \resumeItem{Designed and optimized a \textbf{predictive customer churn model} using PyTorch and XGBoost, outperforming existing benchmark models through advanced feature engineering and model tuning.}
+    \resumeItem{Optimized AWS cloud data storage through an efficient storage tiering algorithm, delivering a validated projected annual cost saving of \textbf{\$1,8 Million}.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+      {\href{https://drive.google.com/file/d/1oS7I4k1XaF4DJGlxWAaO4AW0KdHwUh75}{\textcolor{black}{Technical University Dortmund} }}
+        {Dortmund, NRW, Germany}
+      {Master of Science in Data Science, Current Grade: 2,1} {October 2025- Present}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Credits Completed:} 32 \quad $|$ \quad Currently enrolled; Immatrikulationsbescheinigung available on request.}
+      \resumeItem{\textbf{Relevant Coursework}: Industrial Data Science, Deep Learning, Applied Bayesian Data Analysis, Monte Carlo Simulation, Data Science for Dynamic Systems}
+      \resumeItemListEnd
+  \resumeSubheading
+      {\textcolor{black}{Dr. D. Y. Patil University, Pune}}
+        {Pune, India}
+      {Master of Business Administration in AI and ML, CGPA: 9,12/10} {2024 - 2026}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Relevant Coursework}: Business Analytics, Business Intelligence, Managerial Economics, Strategic Management and Business Policy}
+      \resumeItemListEnd
+\resumeSubheading
+{\href{https://drive.google.com/file/d/1uhJKJk_aMCdEQaJ_YYWTfzUEIzZYQHqD}{\textcolor{black}{Vellore Institute of Technology}}}
+  {Vellore, India}
+  {Bachelor of Technology in Computer Science, CGPA: 8,00/10}{September 2020- May 2024}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework: } Programming for Data Science, Database Management, Artificial Intelligence, Natural Language Processing, Social and Information Networks}
+    \resumeItem{\textbf{Achievement \& Leadership:} Special Achiever award for winning 1st position in an international event organised by \textbf{NASA}; \href{https://drive.google.com/file/d/1NDBjCSFyY7hazB7o_EQTSosphDYL6pyY}{President, SAE Team Infinix (Official NASA HERC Team)}}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{\textbf{Selected Projects}}
+
+\resumeSubHeadingListStart
+\vspace{4pt}
+\resumeProjectHeading{
+\textbf{\textcolor{accent}{Accommodation Content Quality Explorer}}
+$|$ \emph{Content Data Quality KPIs --- Python, Pandas, SQL, Jupyter}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Profiled public accommodation-listing data across three European cities in \textbf{Pandas} and \textbf{SQL}, defining content-quality \textbf{KPIs} --- field completeness, listings whose coordinates fall outside the city they claim, duplicate and near-duplicate entries, price and capacity outliers --- so a data problem becomes a number someone can act on.}
+  \resumeItem{Built a \textbf{dashboard} that tracks each defect rate by city and by content field over time, with drill-through to the offending records, letting a product owner see both the headline quality score and the specific listings behind it.}
+  \resumeItem{Used an \textbf{LLM} to normalise free-text amenity descriptions into a controlled vocabulary and flag internally inconsistent listings, reviewing a manual sample before trusting the labels --- AI as a force multiplier, with a human check in front of it.}
+  \resumeItem{Documented the analysis in \textbf{Jupyter Notebooks} with the quality checks factored into a reusable, testable module, so a new city dataset can be onboarded without rewriting the analysis.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/ABDA_Project_Kings_County_Dataset}{\textcolor{accent}{Location-Level Price Heterogeneity}}}
+$|$ \emph{Bayesian Multilevel Modelling of 21,613 Transactions}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Analyzed \textbf{21,613 transactions across 70 postcode areas} to quantify how much of a price is explained by the property and how much by \textbf{where it is} --- the same question that separates a good location signal from noise.}
+  \resumeItem{Implemented multilevel models in \textbf{R (brms)}, progressing from fully pooled to varying-intercept and varying-slope specifications, and compared them with posterior predictive checks, \textbf{MCMC} diagnostics and \textbf{LOO--CV}.}
+  \resumeItem{Reported the result with \textbf{95\% credible intervals} rather than a single point estimate, showing which location effects were genuinely distinguishable from sampling noise.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Energy-Operations-Forecast}{\textcolor{accent}{Energy Operations Forecast}}}
+$|$ \emph{Data Pipeline, KPI Dashboard \& Automated Reporting}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built an end-to-end pipeline over \textbf{9,651 half-hourly records} of price, demand and weather across three market regions, with engineered lag and rolling features, producing a 7-day forward profile per region and a stress-tested scenario comparison.}
+  \resumeItem{Delivered one pipeline to three audiences: a five-page interactive \textbf{Streamlit/Plotly} dashboard with headline KPIs and regional drill-down, typed flat files for a scheduled \textbf{Power BI} refresh, and an \textbf{automated weekly report} sent on a cron schedule (Airflow DAG included).}
+  \resumeItem{Isolated the forecast generator behind a swappable interface so a trained model can replace the rule-based baseline without touching the pipeline, dashboard or delivery layers --- shipping the simplest thing that worked first.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Studierendenwerk-Dortmund-Freie-Zimmer}{\textcolor{accent}{Student Accommodation Availability Scraper}}}
+$|$ \emph{Self-Initiated Listings Pipeline}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built a \textbf{Python} scraper that monitors student accommodation listings in Dortmund, parsing location, price and amenity details into a structured dataset and surfacing new vacancies as they appear.}
+  \resumeItem{Started it because finding a room was genuinely hard, and used it to secure my own accommodation --- a personal problem turned into an automated data collection pipeline.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+\section{{\textbf{Languages}}}
+\resumeItemListStart
+  \resumeItem{\textbf{English:} Fluent (working language) \quad $|$ \quad \textbf{Hindi:} Native \quad $|$ \quad \textbf{German:} A1 completed, A2 ongoing}
+\resumeItemListEnd
+
+\end{document}

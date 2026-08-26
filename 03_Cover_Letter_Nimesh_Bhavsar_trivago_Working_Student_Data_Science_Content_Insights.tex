@@ -1,0 +1,93 @@
+%-------------------------
+% Cover Letter in Latex
+% Author : Nimesh Bhavsar
+% Tailored for: trivago N.V. - Working Student, Data Science
+%               Content Data Science (Insights) team, Dusseldorf
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage{parskip}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+\usepackage[sfdefault]{roboto}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------ACCENT COLOR----------
+% trivago blue (best-effort match from published brand-color references)
+\definecolor{accent}{HTML}{007DB0}
+
+% Margins - matched to the CV
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedright
+\pagestyle{empty}
+\pdfgentounicode=1
+
+\begin{document}
+
+%----------SENDER----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Working Student --- Data Science \& Insights: Python, SQL \& Dashboards $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+    {\small
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+    +49 15565785113 $|$
+    \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany}
+\end{center}
+
+\vspace{2pt}
+{\color{accent}\hrule height 1pt}
+\vspace{16pt}
+
+%----------RECIPIENT----------
+{\small
+trivago N.V.\\
+Content Data Science (Insights) --- Recruiting\\
+Kesselstra\ss e 5--7\\
+40221 D\"usseldorf\\
+Germany
+}
+
+\vspace{14pt}
+
+\hfill {\small Dortmund, 26.08.2026}
+
+\vspace{14pt}
+
+%----------SUBJECT----------
+\textbf{Application: Working Student --- Data Science, Content Data Science (Insights) team, D\"usseldorf}
+
+\vspace{10pt}
+
+Dear Hiring Team,
+
+\vspace{6pt}
+
+I recently built an accommodation content quality explorer: it profiles public listing data for missing fields, coordinates that fall outside the city a listing claims, and duplicate entries, then tracks each defect rate as a KPI on a dashboard with drill-through to the offending records. Content quality stays invisible until someone turns it into a number --- which is what your Insights team does for millions of travellers.
+
+Before my MSc I spent a year at Mu Sigma as a Decision Scientist. I built agentic LLM workflows that cut manual document processing effort by 15\%, and enterprise RAG systems that improved retrieval accuracy by 40\% --- but the part of that work I would bring here is the discipline around it: A/B testing each embedding and context variant statistically before trusting its output. That is what taking AI seriously as a force multiplier looks like in practice. Day to day I work in Python, Pandas, Jupyter Notebooks and SQL, and I have shipped dashboards that report KPIs to people who do not read code.
+
+Two things in your description made me apply. \emph{Measured on impact, not sophistication} matches how I already work --- in my energy forecasting project I shipped a deliberately simple baseline behind a swappable interface, because the pipeline, dashboard and scheduled delivery were what users needed first. And comparing prices across booking sites means a single wrong geocode or missing amenity quietly costs a traveller a good decision.
+
+I am enrolled in the MSc Data Science at TU Dortmund (Immatrikulationsbescheinigung available) and can work 20 hours per week, starting immediately for at least six months. Dortmund is about an hour from D\"usseldorf, so the two office days are straightforward. I work in English; my German is A1, with A2 in progress.
+
+\vspace{10pt}
+
+Kind regards,
+
+\vspace{18pt}
+
+Nimesh Jitendra Bhavsar
+
+\end{document}
