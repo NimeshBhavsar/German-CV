@@ -123,7 +123,7 @@
 %-----------PROFILE / SUMMARY-----------
 \section{\textbf{Profile}}
 \vspace{4pt}
-\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma. I work daily in \textbf{Python (Pandas, Jupyter Notebooks)} and \textbf{SQL}, build \textbf{dashboards} that make data-quality and performance \textbf{KPIs} visible to non-technical stakeholders, and use \textbf{AI tools} as a force multiplier with human review --- most recently a content-quality explorer that profiles public accommodation listings for missing fields, invalid coordinates and duplicate records. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 6 months}; based in Dortmund, about one hour from D\"usseldorf for the two office days.}
+\small{MSc Data Science student at TU Dortmund with one year of professional Decision Science experience at Mu Sigma. I work daily in \textbf{Python (Pandas, Jupyter Notebooks)} and \textbf{SQL}, build \textbf{dashboards} that make data-quality and performance \textbf{KPIs} visible to non-technical stakeholders, and use \textbf{AI tools} as a force multiplier with human review --- most recently a ranking explainer that mines guest reviews with an LLM and measures with \textbf{SHAP} how much of an accommodation listing's visibility is explained by what guests say rather than by price alone. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 6 months}; based in Dortmund, about one hour from D\"usseldorf for the two office days.}
 \vspace{4pt}
 
 %-----------SKILLS-----------
@@ -131,8 +131,8 @@
 \resumeItemListStart
   \resumeItem{\textbf{Data Analysis \& Programming:} \textbf{Python} (\textbf{Pandas}, NumPy, \textbf{Jupyter Notebooks}, scikit-learn, statsmodels), \textbf{SQL}, R (tidyverse, dplyr, ggplot2); data cleaning and validation, data quality checks, exploratory data analysis, feature engineering.}
   \resumeItem{\textbf{Dashboards \& Reporting:} Power BI, Tableau, Streamlit, Plotly, Matplotlib/Seaborn, Excel; \textbf{KPI} definition and monitoring, dashboard design for business audiences, scheduled and automated report delivery, written analysis and project documentation.}
-  \resumeItem{\textbf{AI Tools \& Automation:} Generative AI, Large Language Models (LLMs), Enterprise RAG, AI agents / agentic workflows, LLM-assisted analysis and coding with human review, semantic search, workflow automation (cron, Airflow DAGs).}
-  \resumeItem{\textbf{Statistics \& Machine Learning:} A/B testing and experimental design, hypothesis testing (t-test, ANOVA, $\chi^2$), regression analysis, Bayesian hierarchical modelling, time series analysis, XGBoost, Random Forest, SHAP explainability.}
+  \resumeItem{\textbf{AI Tools \& Automation:} Generative AI, Large Language Models (LLMs), structured extraction of features from free text with LLMs, Enterprise RAG, AI agents / agentic workflows, LLM-assisted analysis and coding with human review, semantic search, workflow automation (cron, Airflow DAGs).}
+  \resumeItem{\textbf{Statistics \& Machine Learning:} A/B testing and experimental design, hypothesis testing (t-test, ANOVA, $\chi^2$), regression analysis, Bayesian hierarchical modelling, time series analysis, XGBoost, Random Forest, cross-validation and held-out evaluation, SHAP and partial-dependence explainability.}
   \resumeItem{\textbf{Tools \& Ways of Working:} Git/GitHub (branching, code review), VS Code, R Markdown, LaTeX, AWS; reproducible analysis, documentation, working from stakeholder feedback.}
 \resumeItemListEnd
 \vspace{2pt}
@@ -194,15 +194,15 @@
 \resumeSubHeadingListStart
 \vspace{4pt}
 \resumeProjectHeading{
-\textbf{\textcolor{accent}{Accommodation Content Quality Explorer}}
-$|$ \emph{Content Data Quality KPIs --- Python, Pandas, SQL, Jupyter}
+\textbf{\textcolor{accent}{Hotel Ranking Explainer --- What Content Actually Drives Visibility}}
+$|$ \emph{Python, Pandas, SQL, XGBoost, SHAP, LLM}
 }{}
 \vspace{2pt}
 \resumeItemListStart
-  \resumeItem{Profiled public accommodation-listing data across three European cities in \textbf{Pandas} and \textbf{SQL}, defining content-quality \textbf{KPIs} --- field completeness, listings whose coordinates fall outside the city they claim, duplicate and near-duplicate entries, price and capacity outliers --- so a data problem becomes a number someone can act on.}
-  \resumeItem{Built a \textbf{dashboard} that tracks each defect rate by city and by content field over time, with drill-through to the offending records, letting a product owner see both the headline quality score and the specific listings behind it.}
-  \resumeItem{Used an \textbf{LLM} to normalise free-text amenity descriptions into a controlled vocabulary and flag internally inconsistent listings, reviewing a manual sample before trusting the labels --- AI as a force multiplier, with a human check in front of it.}
-  \resumeItem{Documented the analysis in \textbf{Jupyter Notebooks} with the quality checks factored into a reusable, testable module, so a new city dataset can be onboarded without rewriting the analysis.}
+  \resumeItem{Modelled a listing-popularity proxy for public accommodation data across three European cities in \textbf{Python/Pandas} and \textbf{SQL}, combining price, rating, review volume, availability, distance to centre and transport, and amenity flags into a \textbf{gradient-boosted (XGBoost)} model evaluated on a held-out split with cross-validated error.}
+  \resumeItem{Mined free-text guest \textbf{reviews} with an \textbf{LLM} into structured, model-ready features --- aspect-level sentiment (cleanliness, location, noise, staff, value), recurring complaint themes, and a flag where reviews contradict the listing's own description --- validating the extraction against a hand-labelled sample before modelling on it.}
+  \resumeItem{Quantified what guest feedback is actually worth by measuring the \textbf{incremental predictive value} of the review-derived features over a structured-only baseline, then used \textbf{SHAP} and partial-dependence plots to separate how much of a listing's visibility comes from price and location versus what guests say about it.}
+  \resumeItem{Closed the loop in a \textbf{Streamlit} view: a per-listing SHAP waterfall next to the specific review evidence behind each aspect score, so a content owner can see the driver and the sentence that produced it --- reported as associations on a proxy target, not causal effects.}
 \resumeItemListEnd
 
 \resumeProjectHeading{

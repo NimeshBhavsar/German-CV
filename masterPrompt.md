@@ -69,6 +69,7 @@ Header/contact + photo → Headline → Summary → Skills → Education → Wor
 
 **Fake Project**
 - First project should be a "fake" project that can be implemented in 1–2 weeks, using my existing skills and tools, to cover a gap in the ad. It should not be marked as fake in the CV, but I will label it as such in the data bank for my own tracking. It should be realistic, relevant to the role, and clearly demonstrate a skill or tool that the ad requires but I currently lack.
+- Before writing the Project ask me for approval. Give me 3 to 4 different options for the project, including the tools and skills it will demonstrate. Once I approve one, you can write it up in the CV.
 
 **Do not build the latex file. I will do that separately online.**
 ---
