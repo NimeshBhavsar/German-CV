@@ -85,6 +85,7 @@ Header/contact + photo → Headline → Summary → Skills → Education → Wor
 2. **Evidence:** my 1–2 best proofs against THEIR top requirements, with concrete tools and examples from the data bank. Do not retell the CV line by line.
 3. **Company fit (2–3 lines):** something that could only be written about THIS company — a product, program, market, or focus topic named in the ad or found in research.
 4. **Logistics:** hours/week, start date, duration, relocation — only what's relevant.
+5. **Eagerness to join:** express genuine interest in the role and the company's mission.
 
 **Banned phrases:** passionate, dynamic, fast learner, team player, proven track record, "unique opportunity", and any sentence that could appear unchanged in another applicant's letter.
 
@@ -125,118 +126,45 @@ Keep all chat analysis under ~400 words total — spend the effort on the docume
 NA
 
 ### Job description:
+Build the future of financial markets. Build yours.​
+Ready to make a real impact in the financial industry? At Deutsche Börse Group, we'll empower you to grow your career in a supportive and inclusive environment. With our unique business model, driven by 16,000 colleagues around the globe, we actively shape the future of financial markets. Join our One Global Team!
 
-When travelers are searching for a hotel, we want the obvious choice to be trivago! By comparing prices from major booking sites, we're making it easy for people to find hotels they want at a price they'll love. In the lively city of Düsseldorf, we seize opportunities to learn everyday, innovate, and make an enduring mark on the travel industry. A career at trivago is a journey designed for people who crave continuous development and want to thrive in a high-performing team. Here you will find those who aren't afraid of change but rather embrace it, turning every challenge into a pathway for growth. Join trivago, work with a great team, and grow with us!
+Who we are
+Who we are
+Deutsche Börse Group is one of the world’s leading exchange organisations and an innovative market infrastructure provider. With our products and services, we ensure that capital markets are fair, transparent, reliable, and stable. Together, we develop state-of-the-art IT solutions and offer our IT systems all over the world. Play a key role in our mission: to create trust in the markets of today and tomorrow.
 
-Join us in making a difference
-Are you a self-motivated and detail-oriented individual with a passion for data? Our Content Data Science (Insights) team builds innovative solutions that make hotel discovery engaging for millions of travelers worldwide — helping them make fast and informed decisions on where to stay. We're looking for a dynamic team player with an analytical mindset and a practical business sense to support data analysis and entry-level data science work across impactful projects. At trivago, you'll be part of a team that holds high standards and genuinely invests in your growth — we believe the best results come from people who feel supported to do their best work. If you're ready to apply your skills to real-world challenges and grow alongside experienced data scientists, product managers, and engineers, we'd love to hear from you. Apply today!
+Frankfurt am Main
 
+Your career at Deutsche Börse Group
+Your area of work
 
-Get an inside look at data science at trivago:
+As a working student (f/m/d) in the IT Risk & Information Domain unit of IT Governance, Risk & Transformation (GRT) you will support the team in the operationalisation and control of IT risk and governance processes.  
 
+In our fast-paced and technology-driven business, we rely on IT not only to support day-to-day operations but to innovate, grow, and transform. Recognizing this critical role, we are IT Governance, Risk & Transformation (IT-GRT) - a cornerstone of our organization’s technology strategy. With the motto to "safeguard, enable and optimize," our department is dedicated to ensuring that our IT infrastructure and applications, processes, and projects are secure, effective, and aligned with our business goals. 
 
-How you’ll make an impact:
-Support product managers by preparing business analyses and project documentation.
-Apply your analytical and data science skills to explore our data and deliver meaningful insights.
-Collaborate with engineers and analysts to improve processes and better measure key performance indicators.
-Explore and analyse hotel and location data to uncover patterns and surface meaningful insights that inform product decisions.
-Build and maintain dashboards to measure, monitor, and communicate the quality and performance of our content data.
-What you will learn:
-How data and our business impact the travel industry.
-How to sharpen your time management and organisational skills.
-How a data-driven company works internally and how decisions are made.
-How to contribute and work closely with a team of experienced developers, data scientists, and product managers.
-How to collaborate effectively within a dynamic and international team.
-What you'll need to thrive:
-Familiarity with Python, Pandas, and Jupyter Notebooks, along with working knowledge of SQL.
-Strong communication skills and a sharp attention to detail — you can spot inconsistencies in data and turn them into improvement points.
-A genuine learning mindset — you approach challenges with curiosity, actively seek feedback, and are eager to grow through hands-on experience.
-A performance mindset — you take ownership of your work, set clear goals for yourself, and follow through with determination.
-An open and curious mindset toward AI tools and automation — you see AI as a force multiplier for how data science and analytics can operate at scale, and you're excited to develop alongside evolving technologies, engaging with it thoughtfully and with the right guardrails.
-Currently enrolled at a German university (Immatrikulationsbescheinigung required).
- 
-Not ticking every box? We still want to hear from you. Apply, tell us what motivates you, and you could be a great match—now or in the future. Your application does not need to include a photo.
-This is the recruitment process that you can expect for this role (subject to modifications):
-
-Hireflix: One-way video interview
-Screening call – Recruiter / HM
-Technical Interview with live coding exercise with the team
-Interview with stakeholders
  
 
-What you can look forward to:
-At trivago, you'll work with petabytes of real travel data, modern ML infrastructure, and a team that values technical depth and continuous learning — here's what else you can expect:
-Real scale, real ownership.
-You'll work with petabytes of live travel data in production systems — and because our teams are lean, your scope is meaningful from day one.
-Work that sits at the core of the product.
-DS&A at trivago is not a support function: your models and analyses directly shape the marketplace outcomes that matter to travelers and to the business.
-Measured on impact, not sophistication.
-You own your work end-to-end and are evaluated on the outcomes you drive — not on the complexity of the methodology behind them.
-As you grow, so do we.
-This is why at trivago, we prioritize your development, offer personalized coaching through Nilo, and provide workshops, educational meetups, conferences, free online learning courses, and access to a fully-equipped campus library.
-Enjoy your office days.
-Use your daily canteen budget to share lunch with colleagues in our canteen, help yourself to complimentary snacks and drinks in our kitchens, choose from a variety of fitness options with our on-site gym, sports classes, and Urban Sports Club membership, and enjoy the comfort of ergonomic desks and focused work areas.
-Life happens.
-We offer self-determined vacation (with a minimum of 25 vacation days), flexible working hours, up to 2 work from home days weekly. Additionally you can work remotely from a different location, within Germany or selected countries abroad for up to 20 days per year. You also get free access to the Heycare platform for personalized nanny assistance, and an on-campus kids room.
+Your responsibilities: 
 
-Thank you for considering a career at trivago! Our commitment to fostering an inclusive and enriching environment for all talents is at the heart of what we do. We understand that embarking on a new job opportunity is a blend of excitement and curiosity. Should any questions arise before you apply, feel free to reach out to us at joinus@trivago.com. Join us in our mission to make a positive impact on global travel, we look forward to your application!
+You will assist Shared IT SDS team with the execution of different contract related controls and other tasks
+Your role is to support the seamless integration of project-initiated changes into daily business operations
+In addition, you will support in the preparation of presentations, trainings and user guides
+You will gain interesting insights into the IT governance and contract management process of regulated financial entities
+Furthermore, you will actively communicate with stakeholders from many other departments within Deutsche Börse Group
+ 
+
+Your profile:
+
+You are enrolled during the entire period of activity at a state-recognized university as a regular student and have completed at least 2 semesters (Study focus in the field of informatics, mathematics, physics, economics, business studies, humanities or other relevant fields)
+Ideally, you have already gained first practical experience in the IT of financial institutions (e.g. experience abroad, internships)
+You are interested in IT in general as well as in communication with different stakeholders
+You can work independently with a high degree of reliability/flexibility but at the same time you are a team player with excellent communication skills at different levels
+You have very good knowledge in Excel, but also in other MS Office products, and high analytical skills
+You are fluent in written and spoken English. German language skills will be an asset
+ 
 
 ### Current CV:
 ./main.tex
-
-### QnA:
-Answer the following questions to be filled in to the application documents and save it as a text file. If you don't know the answer, leave it blank and I will ask you.
-First Name*
-Last Name*
-Email*
-Phone
-Country*
-
-Phone*
-Location (City)*
-Locate me
-Resume/CV*
-AttachNo file chosen
-Enter manually
-Accepted file types: pdf, doc, docx, txt, rtf
-
-Cover Letter
-AttachNo file chosen
-Enter manually
-Accepted file types: pdf, doc, docx, txt, rtf
-
-What excites you the most about this role?*
-
-In which German university are you currently enrolled in, and what is your expected graduation date?*
-Our hybrid model requires students to work from the office 2 days per week. Can you commute to Düsseldorf?*
-Select...
-
-How many days did you already work this year? (only for permit holders)
-What is your hourly wage expectation (in EUR) for this role?*
-What is your earliest possible start date for this role? (please use DD/MM/YYYY format)*
-Which of the following most accurately describe you?*
-Select...
-
-We foster an inclusive workplace that harnesses diverse perspectives to drive innovation and create a product that resonates widely. Your response will be used to help us identify areas of improvement in our process, and will not be used in the hiring decision.
-
-Which language(s) can you write and speak fluently?*
-Select...
-
-Your Citizenship(s) (select all that apply)*
-Select...
-
-Website or other relevant links (e.g. www.trivago.com; https://company.trivago.com)
-Any additional documents you want to share with us? (University Certificate, Portfolio, etc)
-AttachNo file chosen
-Accepted file types: pdf, doc, docx, txt, rtf
-
-How did you hear about us?*
-Select...
-
-Stay in the know! *
-Select...
-
-
 
 ### Candidate Data Bank:
 dataBank.md
@@ -248,4 +176,7 @@ dataBank.md
 - Preferred story angle (optional): [e.g., reporting/BI, NLP, research]
 - Contact person / company address (optional):
 - Language of documents: [default = language of the ad]
+- while making CV or Cover letter, at the header just dont write  Working Student --- Data Science, write "seeking" Working Student --- Data Science
 - Anything else: 
+  - mention I have MBA degree as well which can help in this role(if needed)
+- Take care of this error """ unexpected EOF while looking for matching `'' """

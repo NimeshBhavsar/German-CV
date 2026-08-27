@@ -904,7 +904,7 @@ Useful for:
 
 ---
 
-# 27. Project 8: Accommodation Content Quality Explorer
+# 27. Project 8: Hotel Ranking Explainer - What Content Actually Drives Visibility
 
 ## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
 
@@ -912,51 +912,150 @@ Useful for:
 Content Data Science (Insights) team, Dusseldorf.
 **Written into CV 03 and Cover Letter 03 as an existing project.** It must be built and pushed to
 GitHub before that application is sent, otherwise both documents contain unsupported claims.
-**Estimated build effort:** 1-2 weeks with existing skills (Python, Pandas, SQL, Jupyter, Streamlit).
+**Estimated build effort:** 1-2 weeks with existing skills (Python, Pandas, SQL, XGBoost, SHAP,
+Jupyter, Streamlit, LLM API).
 
-**Area:** Content data quality, KPI definition, dashboarding, LLM-assisted text normalisation
-**Tools:** Python, Pandas, SQL (DuckDB or SQLite), Jupyter Notebooks, Streamlit/Plotly, an LLM API
-**Target repository:** github.com/NimeshBhavsar/accommodation-content-quality (to be created)
+**Design principle (decided with Nimesh):** LLM does the REVIEW TEXT, classical modelling does the
+MATH. The two halves meet in the feature table.
+
+**Area:** Popularity/ranking modelling, explainable ML, LLM-based text feature extraction
+**Tools:** Python, Pandas, SQL (DuckDB/SQLite), scikit-learn, XGBoost, SHAP, an LLM API,
+Streamlit/Plotly, Jupyter Notebooks
+**Target repository:** github.com/NimeshBhavsar/hotel-ranking-explainer (to be created)
 
 ### Gap it closes
 
-The trivago ad is about content data quality, hotel and location data, KPI measurement and
-dashboards, plus AI tools used with guardrails. The data bank covers Python/Pandas/SQL, dashboards
-and LLM work, but has NO data-quality-as-a-product project and NO location/listings content work.
-This closes all of it in one project, in trivago's own domain.
+The trivago ad is about hotel and location data, patterns that inform product decisions, KPI
+measurement, dashboards, and AI used thoughtfully with guardrails. The data bank already has
+XGBoost/SHAP (RealGames) and LLM work (Mu Sigma), but nothing that joins them, and nothing in the
+accommodation/travel domain. This project does both.
 
 ### Scope to build
 
-1. **Data:** public accommodation-listing data for three European cities (e.g. Inside Airbnb
-   city exports - free, includes lat/long, price, amenities, free-text descriptions, host data).
-   Confirm licence and attribution before publishing.
-2. **Quality KPIs:** field completeness per content field; coordinates falling outside the
-   claimed city boundary; exact and near-duplicate listings; price and capacity outliers.
-   Each expressed as a defect rate that can be tracked over time and by city.
-3. **Dashboard:** Streamlit app - headline quality score, defect rate by city and by field,
-   trend view, drill-through to the offending records.
-4. **LLM step:** normalise free-text amenity strings into a controlled vocabulary and flag
-   internally inconsistent listings; review a manual sample before trusting the labels.
-5. **Engineering:** quality checks factored into a reusable, tested module so a new city dataset
-   can be onboarded without rewriting the analysis; Jupyter notebooks for the narrative analysis.
+1. **Data:** public accommodation-listing data for three European cities (e.g. Inside Airbnb city
+   exports - free; includes price, rating, review counts, availability, lat/long, amenities, and
+   the full free-text review corpus). Confirm licence and attribution before publishing.
+2. **Target:** a listing-popularity proxy (e.g. reviews per month, or an availability-derived
+   occupancy proxy). MUST be described as a proxy in every claim.
+3. **Math half:** structured features - price, rating, review volume, availability, distance to
+   city centre and nearest transport (OpenStreetMap), amenity flags. Gradient-boosted model
+   (XGBoost) with a held-out test split and cross-validated error.
+4. **LLM half:** mine the free-text guest reviews into structured, model-ready features -
+   aspect-level sentiment (cleanliness, location, noise, staff, value), recurring complaint
+   themes, and a flag where reviews contradict the listing description. Validate the extraction
+   against a hand-labelled sample of reviews before modelling on it.
+5. **The joining question:** measure the INCREMENTAL predictive value of the review-derived
+   features over a structured-only baseline. This is the point of the project - it answers
+   "how much is guest feedback actually worth as a signal?"
+6. **Explainability:** SHAP (global importance + per-listing waterfall) and partial-dependence /
+   ALE plots to separate the price and location contribution from the review-sentiment
+   contribution.
+7. **Streamlit view:** per-listing SHAP waterfall next to the specific review sentences that
+   produced each aspect score, so a driver can be traced back to its evidence.
 
 ### Claim boundaries once built
 
-* Claim: the KPI definitions, the dashboard, the LLM normalisation with human review, the
-  reusable check module, and the actual record counts once they exist.
-* Do NOT claim: real hotel/booking-site data, any accuracy or precision figure not actually
-  computed and recorded in the repo, production use, or business impact.
-* The CV deliberately states NO record counts for this project - add real numbers only after
-  the build.
+* Claim: the modelling approach, the LLM review-mining with human validation, the incremental-value
+  comparison, SHAP/PDP explainability, and the real record counts and metrics once computed.
+* Do NOT claim: real trivago or booking-site data, causal effects (it is an association on a proxy
+  target), production use, or any accuracy/uplift figure not actually computed and recorded.
+* The CV deliberately states NO record counts and NO performance numbers for this project -
+  add real numbers only after the build.
+
+### Interview talking points once built
+
+* Why a proxy target is the honest choice when true booking data is unavailable, and what it biases.
+* Why the LLM extraction is validated against hand labels before it is trusted as a feature.
+* Why incremental value over a baseline is a better question than raw model accuracy.
 
 ### Strong Application Angles
 
 Useful for:
 
-* Data quality / data governance roles
-* Content, marketplace and listings analytics
-* Travel, e-commerce and platform data science
-* BI and KPI reporting
+* Travel, marketplace and platform data science
+* Content and ranking analytics
+* Explainable ML / decision science
+* Applied LLM feature engineering
 * Entry-level data science / working student analytics roles
 
 ---
+
+# 28. Project 9: IT Vendor Contract Control Tracker
+
+## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
+
+**Created for:** Application 04 - Deutsche Boerse Group, Working Student (f/m/d),
+IT Risk & Information Domain, IT Governance Risk & Transformation (GRT), Frankfurt am Main.
+**Written into CV 04 and Cover Letter 04 as an existing project.** It must be built before that
+application is sent, otherwise both documents contain unsupported claims.
+**Estimated build effort:** the easiest of the planned projects - roughly 3-5 focused days with
+existing skills (Excel, Power BI, Python). No external data licence, no LLM validation loop,
+no framework research required; the contract portfolio is synthetic and self-generated.
+
+**Area:** IT governance, contract/vendor control execution, control reporting, documentation
+**Tools:** MS Excel (Power Query, PivotTables, structured tables, data validation, conditional
+formatting), Power BI, PowerPoint, Word, Python (synthetic data generation)
+**Target artefact:** a workbook + Power BI file + one-page management deck + user guide.
+Optional GitHub repo: github.com/NimeshBhavsar/it-contract-control-tracker (not yet created;
+no repository link appears in CV 04, so a repo is optional rather than required).
+
+### Gap it closes
+
+The Deutsche Boerse ad asks for contract-related controls, integrating project changes into daily
+business, preparation of presentations/trainings/user guides, very good MS Excel and MS Office,
+and stakeholder communication. The data bank has strong Python/statistics/AI evidence but NO
+contract management, NO control execution, NO governance artefact, and only a generic "Excel
+(data analysis)" skill line. This project closes all of those at once and is the only item in the
+data bank that demonstrates MS Office craft as the deliverable rather than as a side tool.
+
+### Scope to build
+
+1. **Synthetic portfolio:** ~100-150 IT supplier contracts generated in Python, with deliberate
+   dirt in the data (blank owners, inconsistent date formats, duplicate vendor spellings, missing
+   evidence links) so the validation layer has something real to catch.
+   Fields: contract ID, vendor, service, contract owner, service owner, start/end date, notice
+   period, renewal type, exit clause present Y/N, SLA thresholds, last review date, review
+   frequency, evidence link, criticality/risk rating.
+2. **Power Query layer:** ingest, type, deduplicate and validate before anything reaches the
+   register; rejected rows land in a visible exceptions table rather than being dropped silently.
+3. **Control checks (the core):** overdue contract reviews; notice windows closing inside 90 days;
+   missing evidence link; SLA threshold breached; unassigned owner. Each produces a RAG status
+   and an ageing count in days. Driven by structured tables so the whole run is a refresh.
+4. **Management summary:** one PowerPoint page - headline KPIs (contracts in scope, controls
+   passed/failed, open findings, findings older than 30 days) plus an open-findings trend.
+5. **Power BI view:** drill-down by vendor, service and risk rating over the same output.
+6. **User guide + training deck:** Word user guide covering how to refresh, how to interpret each
+   RAG flag, and what to do with an exception; short training deck for a first-time user.
+   This is a required deliverable, not optional - CV 04 and the cover letter both lead on it.
+
+### Claim boundaries once built
+
+* Claim: the register design, the Power Query validation layer, the five automated control checks,
+  RAG/ageing logic, the PowerPoint management summary, the Power BI drill-down, and the user guide
+  and training material.
+* Do NOT claim: real Deutsche Boerse or any real company's contract data, production or audited
+  use, compliance with a named framework (DORA, EBA outsourcing guidelines, ISO 27001, COBIT)
+  unless those controls are actually mapped and documented in the workbook, or any time-saving,
+  error-reduction or cost figure that is not actually measured.
+* The portfolio is explicitly synthetic. If asked in interview, say so immediately - the point of
+  the project is the control and documentation design, not the data.
+* "Power Query" appears in the CV 04 skills line and rests on this build. If the project is not
+  built, remove Power Query from that skills line before sending.
+
+### Interview talking points once built
+
+* Why the exceptions table matters more than the pass rate: a control that silently drops bad rows
+  reports green while failing.
+* Why the user guide took as long as the model, and what happens to a control at handover without one.
+* Which checks are genuinely automatable and which still need a human judgement call.
+
+### Strong Application Angles
+
+Useful for:
+
+* IT governance, risk and control roles
+* Vendor / contract / outsourcing management
+* Regulated financial entities and audit-adjacent working student roles
+* Business analyst and reporting roles where MS Excel and MS Office are the deliverable
+* Any ad asking for "very good Excel", presentations, trainings or user guides
+

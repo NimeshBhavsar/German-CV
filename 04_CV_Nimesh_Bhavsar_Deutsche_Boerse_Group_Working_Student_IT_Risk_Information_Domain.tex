@@ -1,0 +1,237 @@
+%-------------------------
+% Resume in Latex
+% Author : Nimesh Bhavsar
+% Based off of: https://github.com/NimeshBhavsar/Resume
+% License : MIT
+% Tailored for: Deutsche Boerse Group - Working Student (f/m/d),
+%               IT Risk & Information Domain, IT Governance, Risk &
+%               Transformation (GRT), Frankfurt am Main
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{tgpagella}
+\usepackage{libertinus}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+%\usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%----------ACCENT COLOR----------
+% Deutsche Boerse blue (best-effort match from published brand-color references)
+\definecolor{accent}{HTML}{2B328F}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.75\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\star$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Seeking Working Student --- IT Risk \& Governance: MS Excel, MS Office \& Control Reporting $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+     +49 15565785113 $|$
+     \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany
+\end{center}
+\vspace{-6pt}
+
+%-----------PROFILE / SUMMARY-----------
+\section{\textbf{Profile}}
+\vspace{4pt}
+\small{MSc Data Science student at TU Dortmund --- \textbf{2 semesters completed, 32 credits}, enrolled as a regular student for the entire period of activity --- with an MBA in AI \& ML and one year of professional Decision Science experience at Mu Sigma. I build \textbf{controls and reporting in MS Excel and MS Office}: registers that track obligations and evidence, checks that flag what is overdue or missing, and the \textbf{presentations, user guides and trainings} that let someone else run them. Strong \textbf{analytical skills} (Excel, Python, SQL, statistics) and daily practice communicating results to \textbf{stakeholders} at different levels who do not read code. Available \textbf{20 h/week} (more in the lecture-free period), starting \textbf{immediately for at least 12 months}, on site in Frankfurt on agreed days. \textbf{Fluent English}, written and spoken; German A1, A2 in progress.}
+\vspace{4pt}
+
+%-----------SKILLS-----------
+\section{{\textbf{Skills}}}
+\resumeItemListStart
+  \resumeItem{\textbf{MS Excel \& MS Office:} \textbf{MS Excel} --- PivotTables, lookups, structured tables, conditional logic, data validation, Power Query, dashboard workbooks; \textbf{PowerPoint} --- management summaries and training decks; \textbf{Word} --- user guides and process documentation; Outlook; \textbf{Power BI}, Tableau.}
+  \resumeItem{\textbf{Analytical Skills:} Data cleaning, validation and data quality checks; \textbf{KPI} definition, monitoring and trend reporting; exploratory analysis; hypothesis testing (t-test, ANOVA, $\chi^2$); regression and time series analysis; A/B testing and experimental design; \textbf{Python} (Pandas, NumPy, scikit-learn), \textbf{SQL}, R.}
+  \resumeItem{\textbf{IT \& Governance-Relevant Foundations:} Information security analysis, database management, cloud (AWS) storage and cost governance, blockchain and distributed-ledger fundamentals; control design, evidence tracking and RAG status reporting; \textbf{corporate governance} and financial management (MBA coursework).}
+  \resumeItem{\textbf{Automation \& AI Tools:} Automation of recurring manual checks (Power Query refresh, Python, cron, Airflow); Large Language Models (LLMs), Enterprise RAG, AI agents for automated \textbf{document parsing} and information extraction; statistical validation of automated output before it is relied on.}
+  \resumeItem{\textbf{Ways of Working:} \textbf{Communication with stakeholders} at different levels, technical and non-technical; documentation, user guides and training delivery; independent, reliable ownership of recurring deliverables; Git/GitHub, VS Code, LaTeX.}
+\resumeItemListEnd
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+  {\href{https://drive.google.com/file/d/13RMTlsidTEFLCmQP5hAM6XNFgOWlJQT5}{\textbf{MuSigma Inc.}} }{Bengaluru, India}
+{Decision Scientist}{July 2024 - July 2025}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{Developed \textbf{AI agent} workflows for automated \textbf{document parsing} and information extraction, replacing a manual, error-prone pass through documents and \textbf{reducing manual processing effort by 15\%}.}
+    \resumeItem{Conducted \textbf{A/B testing} of embedding models and context strategies, evaluating each variant statistically before it was relied on --- the control that decides whether an automated output can be trusted in production.}
+    \resumeItem{Analyzed a Fortune-50 client's \textbf{AWS} storage estate and designed a tiering algorithm, delivering a validated projected annual \textbf{cost saving of \$1,8 Million} --- IT cost control, quantified and signed off.}
+    \resumeItem{Built \textbf{enterprise RAG systems} improving retrieval accuracy by \textbf{40\%}, working directly with \textbf{stakeholders} across the client organisation to turn stated requirements into a working, documented application.}
+    \resumeItem{Designed a \textbf{predictive customer churn model} (PyTorch, XGBoost), outperforming existing benchmark models through feature engineering and model tuning, and presented the results to a non-technical business audience.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+      {\href{https://drive.google.com/file/d/1oS7I4k1XaF4DJGlxWAaO4AW0KdHwUh75}{\textcolor{black}{Technical University Dortmund} }}
+        {Dortmund, NRW, Germany}
+      {Master of Science in Data Science, Current Grade: 2,1} {October 2025- Present}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{2 semesters completed, 32 credits} \quad $|$ \quad Enrolled as a regular student for the entire period of activity; Immatrikulationsbescheinigung available on request.}
+      \resumeItem{\textbf{Relevant Coursework}: Industrial Data Science, Applied Bayesian Data Analysis, Monte Carlo Simulation, Deep Learning, Data Science for Dynamic Systems}
+      \resumeItemListEnd
+  \resumeSubheading
+      {\textcolor{black}{Dr. D. Y. Patil University, Pune}}
+        {Pune, India}
+      {Master of Business Administration in AI and ML, CGPA: 9,12/10} {2024 - 2026}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Relevant Coursework}: Business Ethics and \textbf{Corporate Governance}, Financial Management, Business Intelligence, Business Analytics, Strategic Management and Business Policy, Operations Management}
+      \resumeItemListEnd
+\resumeSubheading
+{\href{https://drive.google.com/file/d/1uhJKJk_aMCdEQaJ_YYWTfzUEIzZYQHqD}{\textcolor{black}{Vellore Institute of Technology}}}
+  {Vellore, India}
+  {Bachelor of Technology in Computer Science, CGPA: 8,00/10}{September 2020- May 2024}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework: } \textbf{Information Security Analysis}, Database Management, Programming for Data Science, Blockchain and Cryptocurrency, Artificial Intelligence}
+    \resumeItem{\textbf{Achievement \& Leadership:} Special Achiever award for winning 1st position in an international event organised by \textbf{NASA}; \href{https://drive.google.com/file/d/1NDBjCSFyY7hazB7o_EQTSosphDYL6pyY}{President, SAE Team Infinix (Official NASA HERC Team)} --- coordinated a cross-disciplinary student team against a fixed external deadline}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{\textbf{Selected Projects}}
+
+\resumeSubHeadingListStart
+\vspace{4pt}
+\resumeProjectHeading{
+\textbf{\textcolor{accent}{IT Vendor Contract Control Tracker}}
+$|$ \emph{MS Excel (Power Query, PivotTables), Power BI, PowerPoint}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built a \textbf{contract control register in MS Excel} over a portfolio of IT supplier contracts, modelling the fields a regulated entity has to be able to evidence --- service and contract owner, renewal and notice dates, exit clauses, SLA thresholds, last review date and evidence links --- with \textbf{Power Query} cleaning and validating each input before it reaches the register.}
+  \resumeItem{Automated the recurring \textbf{controls} that are otherwise executed by hand: overdue contract reviews, notice windows closing inside 90 days, missing evidence, breached SLA thresholds and unassigned owners --- each flagged with a \textbf{RAG status} and an ageing count, turning a manual pass through the workbook into a refresh.}
+  \resumeItem{Reported to two audiences from one source: a one-page \textbf{management presentation} with headline \textbf{KPIs} and the open-findings trend, and a \textbf{Power BI} view for drill-down by vendor, service and risk rating.}
+  \resumeItem{Wrote the \textbf{user guide} and a short \textbf{training} deck so the control can be executed by someone who did not build it --- the part that decides whether a control survives the handover into day-to-day operations.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Energy-Operations-Forecast}{\textcolor{accent}{Energy Operations Forecast}}}
+$|$ \emph{Reporting Pipeline, KPI Dashboard \& Scheduled Delivery}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built a recurring operational reporting process over \textbf{9,651 half-hourly records} of price, demand and weather across three market regions, including the data cleaning, validation and engineered features the report depends on.}
+  \resumeItem{Delivered one pipeline to three audiences: a five-page interactive dashboard with headline \textbf{KPIs} and regional drill-down, typed flat files sized for a scheduled \textbf{Power BI} refresh, and an \textbf{automated weekly report} distributed on a cron schedule (Airflow DAG included) --- a report that runs without me.}
+  \resumeItem{Added a scenario stress test comparing a baseline against a shocked case at interval level, and isolated the generator behind a documented, swappable interface so the underlying model can be replaced without touching the pipeline, dashboard or delivery layers.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Studierendenwerk-Dortmund-Freie-Zimmer}{\textcolor{accent}{Student Accommodation Availability Monitor}}}
+$|$ \emph{Self-Initiated Automation}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built a \textbf{Python} monitor that checks student accommodation listings in Dortmund on a schedule, parsing location, price and amenity details into a structured dataset and surfacing new vacancies as they appear.}
+  \resumeItem{Started it because finding a room was genuinely difficult, ran and maintained it myself, and used it to secure my own accommodation --- a manual daily check turned into a reliable automated one.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+\section{{\textbf{Languages}}}
+\resumeItemListStart
+  \resumeItem{\textbf{English:} Fluent, written and spoken (working language) \quad $|$ \quad \textbf{Hindi:} Native \quad $|$ \quad \textbf{German:} A1 completed, A2 currently in progress}
+\resumeItemListEnd
+
+\end{document}
