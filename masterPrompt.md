@@ -180,3 +180,4 @@ dataBank.md
 - Anything else: 
   - mention I have MBA degree as well which can help in this role(if needed)
 - Take care of this error """ unexpected EOF while looking for matching `'' """
+- For Projects title dont write Selected Projects, just write Projects
