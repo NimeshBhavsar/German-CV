@@ -1059,3 +1059,95 @@ Useful for:
 * Business analyst and reporting roles where MS Excel and MS Office are the deliverable
 * Any ad asking for "very good Excel", presentations, trainings or user guides
 
+
+---
+
+# 29. Project 10: Connected Vehicle Data Quality Monitor
+
+## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
+
+**Created for:** Application 05 - Kia Connect GmbH, Intern Data Platforms & Analytics
+(all genders welcome), Frankfurt am Main.
+**Written into CV 05 and Cover Letter 05 as an existing project.** It must be built before that
+application is sent, otherwise both documents contain unsupported claims.
+**Estimated build effort:** the cheapest planned project so far - roughly 3-4 focused days.
+Synthetic self-generated data (no licence, no API key, no hand-labelling, no LLM validation
+loop), and the architecture is a direct reuse of the Energy Operations Forecast skeleton
+(Python + pandas + typed CSV/Parquet layers + Streamlit/Plotly + scheduled run).
+
+**Area:** Data platform operations, data quality monitoring, service performance reporting,
+technical documentation
+**Tools:** Python, pandas, DuckDB (SQL), Streamlit, Plotly, Parquet/CSV, cron,
+Power BI (ingestion target), Git/GitHub, Markdown documentation
+**Target repository:** github.com/NimeshBhavsar/connected-vehicle-dq-monitor (to be created;
+no repository link appears in CV 05, so the repo is optional rather than required)
+
+### Gap it closes
+
+The Kia Connect ad asks for monitoring of data quality, data availability and service
+performance for connected vehicle data platforms; data lifecycle management and technical
+documentation practices; APIs and data integration; SQL and Python; the ability to develop
+web-based solutions from complex data analysis; and support of external stakeholders during
+onboarding, integration and testing. The data bank has Python/SQL, pipelines and dashboards
+(Energy Operations Forecast) but NO data-quality monitoring layer, NO service-performance
+monitoring, NO connected-vehicle or automotive domain evidence, and no onboarding-facing
+documentation artefact. This project closes all of those at once.
+
+### Scope to build
+
+1. **Synthetic connected-vehicle event feed:** ~3 European markets, a fleet of simulated
+   vehicles, event types covering trip start/end, charging sessions, remote climate commands
+   and location/POI lookups. Generated with deliberate defects so the validation layer has
+   something real to catch: late-arriving batches, missing required fields, schema drift
+   (renamed/added column mid-stream), out-of-range signals (state of charge > 100%,
+   negative odometer delta, impossible coordinates), duplicate event IDs, and market-level
+   outage windows.
+2. **SQL layer (DuckDB):** staging -> validated -> rejected. Rejected rows land in a visible
+   exceptions table rather than being dropped silently.
+3. **Control checks (the core):** feed freshness / data availability against a per-market SLA;
+   required-field completeness; schema drift detection; value-range violations; duplicate
+   rate; endpoint response-time percentiles as a service-performance proxy. Each check emits
+   a RAG status and an ageing count in days.
+4. **Streamlit web app:** per-market data-quality scorecard, availability timeline, drill-down
+   into the failing records, and an onboarding view answering "what does my feed look like
+   today?" for an external stakeholder.
+5. **Power BI-ready outputs:** typed flat CSVs written for a scheduled Power BI refresh;
+   whole run schedulable via cron.
+6. **Technical documentation (required deliverable, not optional):** data dictionary, check
+   catalogue with thresholds and owners, and a runbook for what to do when a check turns red.
+   CV 05 and the cover letter both lead on this.
+
+### Claim boundaries once built
+
+* Claim: the feed design and its injected failure modes, the SQL staging/validated/rejected
+  layer, the six checks with RAG and ageing logic, the exceptions table, the Streamlit web
+  scorecard, the Power BI-ready outputs, and the documentation set.
+* Do NOT claim: real Kia, Kia Connect or any OEM telematics data; production or real
+  stakeholder use; any accuracy, uplift, time-saving or error-reduction figure that is not
+  actually measured and recorded in the repo.
+* **No AWS claim from this project.** It runs locally. AWS in CV 05 rests solely on the
+  Mu Sigma storage-tiering work. If the monitor is never deployed to AWS, do not let it be
+  described as a cloud deployment.
+* **No Spark, no QuickSight, no Foundry, no Salesforce, no JIRA, no JavaScript/AngularJS.**
+  These are real gaps against the Kia ad and are deliberately absent from CV 05.
+* The data is explicitly synthetic and the CV says so. If asked in interview, lead with that -
+  the point of the project is the control and documentation design, not the data.
+
+### Interview talking points once built
+
+* Why an outage and a genuinely quiet market look identical in a raw count, and which check
+  separates them.
+* Why the exceptions table matters more than the pass rate: a monitor that silently drops bad
+  rows reports green while the feed is broken.
+* Which checks belong at ingest and which belong at the reporting layer, and why that split
+  changes who gets paged.
+
+### Strong Application Angles
+
+Useful for:
+
+* Connected car, telematics, mobility and automotive data roles
+* Data platform / data operations / data reliability roles
+* Any ad asking for data quality monitoring, data availability, SLAs or technical documentation
+* Data engineering and analytics engineering working student / internship roles
+* Stakeholder-facing onboarding and integration support

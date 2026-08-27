@@ -126,42 +126,101 @@ Keep all chat analysis under ~400 words total — spend the effort on the docume
 NA
 
 ### Job description:
-Build the future of financial markets. Build yours.​
-Ready to make a real impact in the financial industry? At Deutsche Börse Group, we'll empower you to grow your career in a supportive and inclusive environment. With our unique business model, driven by 16,000 colleagues around the globe, we actively shape the future of financial markets. Join our One Global Team!
 
-Who we are
-Who we are
-Deutsche Börse Group is one of the world’s leading exchange organisations and an innovative market infrastructure provider. With our products and services, we ensure that capital markets are fair, transparent, reliable, and stable. Together, we develop state-of-the-art IT solutions and offer our IT systems all over the world. Play a key role in our mission: to create trust in the markets of today and tomorrow.
+Intern Data Platforms & Analytics (all genders welcome)
+Frankfurt am Main, Germany (Deutschland)
+Full Time
+Intern
+Join the movement and find new inspiration.
 
-Frankfurt am Main
+We have an exciting opportunity as:
+Intern Data Platforms & Analytics (all genders welcome)
 
-Your career at Deutsche Börse Group
-Your area of work
+at the Kia Connect GmbH in Frankfurt/Main, Germany.
 
-As a working student (f/m/d) in the IT Risk & Information Domain unit of IT Governance, Risk & Transformation (GRT) you will support the team in the operationalisation and control of IT risk and governance processes.  
+Check out more about Kia Connect at our LinkedIn page or at our Webpage.
 
-In our fast-paced and technology-driven business, we rely on IT not only to support day-to-day operations but to innovate, grow, and transform. Recognizing this critical role, we are IT Governance, Risk & Transformation (IT-GRT) - a cornerstone of our organization’s technology strategy. With the motto to "safeguard, enable and optimize," our department is dedicated to ensuring that our IT infrastructure and applications, processes, and projects are secure, effective, and aligned with our business goals. 
+Job Mission:
 
- 
+You will support the Data Platform & Analytics team at Kia Connect in managing and improving data platforms and analytics solutions across Connected Car, Customer Data, and Mobility Data.
 
-Your responsibilities: 
+You will gain hands-on experience working with data and contribute to projects that support the digital and connected-car business across Europe.
 
-You will assist Shared IT SDS team with the execution of different contract related controls and other tasks
-Your role is to support the seamless integration of project-initiated changes into daily business operations
-In addition, you will support in the preparation of presentations, trainings and user guides
-You will gain interesting insights into the IT governance and contract management process of regulated financial entities
-Furthermore, you will actively communicate with stakeholders from many other departments within Deutsche Börse Group
- 
+For your internship at Kia Connect you need to be enrolled at the University (within European Union) during the whole internship period. Furthermore you need a valid visa and an unrestricted permit to work in Germany. We recommend completing a six-month internship with us (with possibility to prolong to 12 months), as this gives you sufficient time to learn about Kia Connect and familiarize yourself with your topic.
 
-Your profile:
+Your Responsibilities:
 
-You are enrolled during the entire period of activity at a state-recognized university as a regular student and have completed at least 2 semesters (Study focus in the field of informatics, mathematics, physics, economics, business studies, humanities or other relevant fields)
-Ideally, you have already gained first practical experience in the IT of financial institutions (e.g. experience abroad, internships)
-You are interested in IT in general as well as in communication with different stakeholders
-You can work independently with a high degree of reliability/flexibility but at the same time you are a team player with excellent communication skills at different levels
-You have very good knowledge in Excel, but also in other MS Office products, and high analytical skills
-You are fluent in written and spoken English. German language skills will be an asset
- 
+You will be part of our European Connected Car -  Data Platforms & Analytics Team.
+
+You will research automotive trends, study customer behaviors and help us to pinpoint our products towards the needs of our future customers
+
+You will not get bored: You will work with all latest tools and technology to uncover insights from data and translate them into recommendations that optimizes Kia’s business activities
+
+Support various teams and markets with the analytics set-up to monitor, benchmark and predict performance
+
+Contribute to improving data processes through automation and process optimization.
+
+Support external stakeholders during onboarding, integration, testing, and operational activities related to Kia Connect data products and services.
+
+Assist in monitoring data quality, data availability, and service performance for connected vehicle data platforms.
+
+Your Profile:
+
+Bachelor Degree in Big Data/Data Science. Alternatively a Bachelor or master degree in Business Analytics, Engineering, Computer Science with Data Science certification
+
+Strong interest in connected vehicles, mobility services, and automotive technology.
+
+Knowledge of data analysis and data management concepts.
+
+Experience with Python and SQL for data analysis and reporting.
+
+Understanding of APIs, data integration, and AWS cloud-based data platforms.
+
+Understanding of data lifecycle management, data quality monitoring, and technical documentation practices.
+
+Ability to develop web-based solutions from complex data analysis
+
+Interest in automotive; experience in automotive industry is a plus
+
+Knowledge in Data Engineering (Spark/SQL): Understanding of different data visualizations tools for i.e., AWS QuickSight, Tableau, Power BI, Foundry by Palantir etc.
+
+Knowledge of coding languages (e.g., Python, C++, Java, JavaScript) and frameworks/systems (e.g., AngularJS, Git)
+
+Knowledge in areas of Data Analytics, Artificial Intelligence and Cloud-Architecture (i.e., AWS, Azure, Impact/Foundry)
+
+Good knowledge of Microsoft Excel and PowerPoint, JIRA is a plus
+
+Knowledge about Salesforce tools is a plus
+
+Fluent in English (written and spoken), additional European languages are a plus
+
+About Kia Connect:
+
+Kia Connect was founded in 2019 as a fully owned subsidiary of Kia Europe and is therefore part of the fifth-largest automotive group in the world.
+
+Kia is a global mobility brand with a vision to create sustainable mobility solutions for consumers, communities, and societies around the world. Founded in 1944, Kia has been building motorcycles, cars and trucks for more than 75 years.
+
+Kia is now spearheading the popularization of electrified and battery electric vehicles, developing a growing range of mobility services while encouraging millions of people to explore the best ways of getting around. Our brand slogan – ‘Movement that inspires’ – reflects our commitment to inspire consumers through our products and services.
+
+Kia Europe is the European sales and manufacturing arm of Kia Corporation. From our headquarters in Frankfurt, Germany, we lead 39 markets across Europe and the Caucasus, employing more than 5,500 persons, including about 3,500 blue collar workers in our state of the art car plant in Zilina, Slovakia.
+
+In 2019 Kia Europe has launched its Connected Car services with the latest generation of the Kia Soul and will continue the rollout to its complete European Lineup. The role of Kia Connect is to manage these services as well as to develop, deploy and monetize future services to enhance the convenience of our customers and the profitability of our company.
+
+Do you have what it takes to join our team? We are looking forward to getting to know you!
+
+You will enjoy working with us if you like these things:
+
+A pulsating international environment. Our workforce is composed of people from 37 nations.
+
+Playing an active and important part in the development of Kia in Europe.
+
+Developing new frameworks and solutions.
+
+Demanding challenges to which you can creatively contribute.
+
+A competitive compensation package; private leasing offer; systematic off and on-the-job training, free staff restaurant, support as concerns Health Management and more.
+
+If you’re interested to become part of our Kia team, please apply via our online portal. We are looking forward to getting to know you.
 
 ### Current CV:
 ./main.tex
