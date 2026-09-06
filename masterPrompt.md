@@ -126,101 +126,84 @@ Keep all chat analysis under ~400 words total — spend the effort on the docume
 NA
 
 ### Job description:
+Working Student - Data Engineer (f/m/d)
+__vacancyopjusttionswidget.opt-Type of Employment__Part-time
+__vacancyopjusttionswidget.opt-Unit__General Business
+__vacancyopjusttionswidget.opt-Category__IT
+__vacancyopjusttionswidget.opt-Location __Berlin
+__vacancyopjusttionswidget.opt-Job Type__Student
+__vacancyopjusttionswidget.opt-Employment Type__Temporary
+__jobinformationwidget.freetext.ExternalReference__
+REF12747M
 
-Intern Data Platforms & Analytics (all genders welcome)
-Frankfurt am Main, Germany (Deutschland)
-Full Time
-Intern
-Join the movement and find new inspiration.
+Apply
+Save
+Share
+Do you want to be part of the clean energy transition and make a real impact through data?
 
-We have an exciting opportunity as:
-Intern Data Platforms & Analytics (all genders welcome)
+Our Vatttenfall Information Services GmbH is looking for a 
 
-at the Kia Connect GmbH in Frankfurt/Main, Germany.
+Working Student - Data Engineer (f/m/d)
 
-Check out more about Kia Connect at our LinkedIn page or at our Webpage.
+located in Berlin and starting as soon as possible.
 
-Job Mission:
+As a Working Student - Data Engineer at Vattenfall, you’ll be part of an agile SCRUM/KANBAN team working with advanced analytics tools across various financial systems to solve complex issues, collaborating closely with Financial Controlling stakeholders. You will support the development and operation of modern data platforms and analytics solutions. You will work closely with data engineers, BI developers, and business stakeholders to enable reliable, scalable, and transparent data solutions.
 
-You will support the Data Platform & Analytics team at Kia Connect in managing and improving data platforms and analytics solutions across Connected Car, Customer Data, and Mobility Data.
+Your responsibilities
 
-You will gain hands-on experience working with data and contribute to projects that support the digital and connected-car business across Europe.
+Support the development and maintenance of data pipelines using modern ETL/ELT approaches
+Assist in analytics and BI solutions within the Microsoft Azure ecosystem (e.g. Azure Synapse, SQL Pools, Azure SQL Database, PostgreSQL, Snowflake, Databricks, Data Factory)
+Contribute to product and data solution development using Python and SQL
+Support data modelling and data warehousing activities
+Work with version control and CI/CD pipelines (e.g. Azure DevOps, Git)
+Collaborate in agile development teams and actively participate in sprint ceremonies
+Analyze business requirements and translate them into technical / IT specifications, proactively aligning with other developers
+Location  
+Berlin 
 
-For your internship at Kia Connect you need to be enrolled at the University (within European Union) during the whole internship period. Furthermore you need a valid visa and an unrestricted permit to work in Germany. We recommend completing a six-month internship with us (with possibility to prolong to 12 months), as this gives you sufficient time to learn about Kia Connect and familiarize yourself with your topic.
 
-Your Responsibilities:
+Qualifications
 
-You will be part of our European Connected Car -  Data Platforms & Analytics Team.
+Your profile / who are you? 
 
-You will research automotive trends, study customer behaviors and help us to pinpoint our products towards the needs of our future customers
+immatriculated student at a german university
+Experience or strong interest in analytics, BI, and data engineering, ideally in a cloud environment
+Good programming skills in Python and SQL
+Basic understanding of data warehousing and data modelling concepts
+Familiarity with CI/CD pipelines, Git, and agile ways of working
+Strong communication skills in written and spoken English
+Curious, proactive mindset with the ability to ask questions and seek guidance when needed
+Strong motivation to learn Power BI dashboard development and data visualization
+Interest in understanding industry and financial systems, such as SAP ERP, IAM, EAM, SCADA, Profit & Loss statements, and business planning tools
 
-You will not get bored: You will work with all latest tools and technology to uncover insights from data and translate them into recommendations that optimizes Kia’s business activities
+Additional Information
 
-Support various teams and markets with the analytics set-up to monitor, benchmark and predict performance
+Our offer 
 
-Contribute to improving data processes through automation and process optimization.
+Hands-on experience in a professional data engineering environment
+Exposure to modern cloud-based data platforms and real business use cases
+Close collaboration with experienced developers and data professionals
+A flexible working student role alongside your studies
+More Information 
 
-Support external stakeholders during onboarding, integration, testing, and operational activities related to Kia Connect data products and services.
+Starting date: as soon as possible
+Working hours: 19 hours/week
+Contract term: 12 months
+We kindly request that you do not send applications by any means other than via our website as we cannot guarantee that we will be able to process applications that are not made via our website. 
+ 
+For more information about the recruitment process you are welcome to contact our recruiter Alexandra Weitkus via alexandramichelle.weitkus@vattenfall.de.
 
-Assist in monitoring data quality, data availability, and service performance for connected vehicle data platforms.
+At Vattenfall we are convinced that diversity contributes to build a more profitable and attractive company and we strive to be good role model regarding diversity. Vattenfall works actively for all employees to have the same opportunities and rights regardless of gender, ethnicity, age, transgender identity or expression, religion or other belief, disability or sexual orientation.
 
-Your Profile:
+The security of Vattenfall and its employees is essential. For that reason, a pre-employment screening will be part of your recruitment process. The screening is based on the role you will fulfill within Vattenfall. The screening will be performed by a third party, DISA. 
+ 
+We look forward to receiving your application! 
 
-Bachelor Degree in Big Data/Data Science. Alternatively a Bachelor or master degree in Business Analytics, Engineering, Computer Science with Data Science certification
 
-Strong interest in connected vehicles, mobility services, and automotive technology.
+Company Description
 
-Knowledge of data analysis and data management concepts.
+Vattenfall is a European energy company with approximately 21 000 employees. For more than 100 years we have electrified industries, supplied energy to people’s homes and modernized our way of living through innovation and cooperation. We are looking for talented individuals who, in addition to their passion for their own role, also have strong team spirit and want to contribute to supporting a meaningful corporate mission. 
 
-Experience with Python and SQL for data analysis and reporting.
-
-Understanding of APIs, data integration, and AWS cloud-based data platforms.
-
-Understanding of data lifecycle management, data quality monitoring, and technical documentation practices.
-
-Ability to develop web-based solutions from complex data analysis
-
-Interest in automotive; experience in automotive industry is a plus
-
-Knowledge in Data Engineering (Spark/SQL): Understanding of different data visualizations tools for i.e., AWS QuickSight, Tableau, Power BI, Foundry by Palantir etc.
-
-Knowledge of coding languages (e.g., Python, C++, Java, JavaScript) and frameworks/systems (e.g., AngularJS, Git)
-
-Knowledge in areas of Data Analytics, Artificial Intelligence and Cloud-Architecture (i.e., AWS, Azure, Impact/Foundry)
-
-Good knowledge of Microsoft Excel and PowerPoint, JIRA is a plus
-
-Knowledge about Salesforce tools is a plus
-
-Fluent in English (written and spoken), additional European languages are a plus
-
-About Kia Connect:
-
-Kia Connect was founded in 2019 as a fully owned subsidiary of Kia Europe and is therefore part of the fifth-largest automotive group in the world.
-
-Kia is a global mobility brand with a vision to create sustainable mobility solutions for consumers, communities, and societies around the world. Founded in 1944, Kia has been building motorcycles, cars and trucks for more than 75 years.
-
-Kia is now spearheading the popularization of electrified and battery electric vehicles, developing a growing range of mobility services while encouraging millions of people to explore the best ways of getting around. Our brand slogan – ‘Movement that inspires’ – reflects our commitment to inspire consumers through our products and services.
-
-Kia Europe is the European sales and manufacturing arm of Kia Corporation. From our headquarters in Frankfurt, Germany, we lead 39 markets across Europe and the Caucasus, employing more than 5,500 persons, including about 3,500 blue collar workers in our state of the art car plant in Zilina, Slovakia.
-
-In 2019 Kia Europe has launched its Connected Car services with the latest generation of the Kia Soul and will continue the rollout to its complete European Lineup. The role of Kia Connect is to manage these services as well as to develop, deploy and monetize future services to enhance the convenience of our customers and the profitability of our company.
-
-Do you have what it takes to join our team? We are looking forward to getting to know you!
-
-You will enjoy working with us if you like these things:
-
-A pulsating international environment. Our workforce is composed of people from 37 nations.
-
-Playing an active and important part in the development of Kia in Europe.
-
-Developing new frameworks and solutions.
-
-Demanding challenges to which you can creatively contribute.
-
-A competitive compensation package; private leasing offer; systematic off and on-the-job training, free staff restaurant, support as concerns Health Management and more.
-
-If you’re interested to become part of our Kia team, please apply via our online portal. We are looking forward to getting to know you.
 
 ### Current CV:
 ./main.tex

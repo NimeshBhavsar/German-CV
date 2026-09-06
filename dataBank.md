@@ -1151,3 +1151,102 @@ Useful for:
 * Any ad asking for data quality monitoring, data availability, SLAs or technical documentation
 * Data engineering and analytics engineering working student / internship roles
 * Stakeholder-facing onboarding and integration support
+
+---
+
+# 30. Project 11: Financial Controlling Data Mart - Plan vs. Actual Reporting Pipeline
+
+## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
+
+**Created for:** Application 06 - Vattenfall Information Services GmbH, Working Student -
+Data Engineer (f/m/d), Berlin, Ref. REF12747M (added 06.09.2026).
+**Written into CV 06 and Cover Letter 06 as an existing project.** It must be built before
+that application is sent, otherwise both documents contain unsupported claims.
+**Estimated build effort:** roughly 4-5 focused days. Synthetic self-generated data (no
+licence, no API key, no hand-labelling, no LLM loop); the ingest/typed-layer/publish
+skeleton is a direct reuse of the Energy Operations Forecast architecture. The only genuinely
+new pieces are the star schema, the SQL test suite and the GitHub Actions workflow.
+
+**Area:** Data engineering, ETL/ELT, data warehousing and dimensional modelling, CI/CD for
+data pipelines, financial controlling reporting
+**Tools:** Python, pandas, SQL, PostgreSQL (Docker locally, GitHub Actions service container
+in CI), DuckDB (local ad-hoc), Parquet/typed CSV, Power BI (ingestion target), Git/GitHub,
+GitHub Actions, Markdown documentation
+**Target repository:** github.com/NimeshBhavsar/financial-controlling-data-mart (to be
+created; no repository link appears in CV 06, so the repo is optional rather than required)
+
+### Gap it closes
+
+The Vattenfall ad asks for ETL/ELT pipeline development, data modelling and data warehousing,
+Python and SQL, CI/CD pipelines with Git, Power BI dashboard development, and an interest in
+financial systems (SAP ERP, Profit & Loss statements, business planning tools). The data bank
+had Python, SQL, pipelines and dashboards (Energy Operations Forecast) but NO dimensional
+model, NO warehouse layer, NO CI/CD evidence and NO financial-systems artefact beyond MBA
+coursework. This project closes all four at once and is the only project that lets the CV say
+"data warehousing", "data modelling" and "CI/CD" truthfully.
+
+### Scope to build
+
+1. **Synthetic SAP ERP-style GL extract:** postings across ~4 company codes, ~30 cost centres
+   under a 3-level hierarchy, a chart of accounts split into P&L and balance-sheet accounts,
+   and 24 monthly periods. A separate budget/plan table stands in for a business planning
+   tool. Inject realistic defects: late postings arriving after period close, mixed
+   currencies, missing cost centre on a small share of rows, duplicate document numbers, and
+   a mid-stream renamed column (schema drift).
+2. **ELT layers:** raw file landing -> `staging` (typed, one row per source row) -> `core`
+   (star schema) -> `mart` (reporting views). Rejected rows land in a visible exceptions
+   table, never dropped silently.
+3. **Dimensional model (the core claim):** `fact_gl_posting` and `fact_plan` against conformed
+   `dim_account`, `dim_cost_center`, `dim_company_code` and `dim_period`. Surrogate keys, and
+   an SCD Type 2 on the cost-centre hierarchy so a reorganisation does not rewrite history.
+4. **SQL data tests:** referential integrity on every FK, uniqueness on document number,
+   not-null on required fields, accepted-value checks on account type, and a control-total
+   reconciliation asserting that the sum of the fact table equals the sum of the source
+   extract per period. A failing test must fail the build.
+5. **CI/CD:** GitHub Actions workflow spinning up a PostgreSQL service container, running the
+   full load and the whole test suite on every push and pull request. Branch + PR review
+   workflow used deliberately so the Git story on the CV is real.
+6. **Power BI outputs:** typed flat mart exports sized for a scheduled Power BI refresh, and a
+   cost-centre P&L / budget-variance report built on them (this is the piece the ad calls
+   "motivation to learn Power BI dashboard development" - build at least one real report).
+7. **Documentation:** data dictionary, check catalogue with thresholds and owners, and a short
+   README with the star-schema diagram.
+
+### Claim boundaries once built
+
+* Claim: the synthetic extract design and its injected failure modes, the staging/core/mart
+  layering, the star schema with surrogate keys and the SCD2 cost-centre hierarchy, the SQL
+  test suite including control-total reconciliation, the GitHub Actions CI pipeline, the
+  Power BI report, and the documentation set.
+* Do NOT claim: real SAP, real Vattenfall or any real company financial data; production or
+  real stakeholder use; any accuracy, time-saving or cost figure that is not actually measured
+  and recorded in the repo.
+* **No Azure claim from this project.** It runs locally and in GitHub Actions. Azure appears in
+  CV 06 only on the "Currently learning" line and must stay labelled as in progress; that
+  line is only honest if the Azure SQL Database / Data Factory learning is actually underway.
+* **No Snowflake, no Databricks, no Azure Synapse, no Azure Data Factory, no Azure DevOps, no
+  dbt claim.** These are real gaps against the Vattenfall ad and are deliberately absent from
+  the CV except as in-progress learning.
+* **No SCRUM/agile claim.** CV 06 makes none, and Cover Letter 06 states the gap openly.
+* The data is explicitly synthetic and the CV says so.
+
+### Interview talking points once built
+
+* Why the control-total reconciliation is the test that matters: every other check can pass
+  while a join silently drops half the postings.
+* Why SCD Type 2 on the cost-centre hierarchy and not a simple overwrite - what a
+  reorganisation does to last year's variance report if you overwrite.
+* Which checks belong in CI and which belong as a monitored run in production, and why the
+  answer differs for a late posting versus a missing cost centre.
+* Why late-arriving postings after period close are a modelling decision, not a data problem.
+
+### Strong Application Angles
+
+Useful for:
+
+* Data engineering / analytics engineering working student and internship roles
+* Any ad naming ETL/ELT, data warehousing, data modelling, star schema or dimensional modelling
+* Any ad naming CI/CD, Git workflows or automated data testing
+* Finance, controlling, FP&A and financial-systems-adjacent data roles
+* BI and reporting roles where Power BI sits on top of a modelled warehouse
+* Energy and utilities employers (pairs naturally with Energy Operations Forecast)

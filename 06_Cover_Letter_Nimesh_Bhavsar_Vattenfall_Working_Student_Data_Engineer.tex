@@ -1,0 +1,97 @@
+%-------------------------
+% Cover Letter in Latex
+% Author : Nimesh Bhavsar
+% Tailored for: Vattenfall Information Services GmbH - Working Student
+%               Data Engineer (f/m/d), Berlin, REF12747M
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage{parskip}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+\usepackage[sfdefault]{roboto}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------ACCENT COLOR----------
+% Vattenfall Blue - official primary brand colour. Vattenfall Yellow
+% (#FFDA00) is the other primary colour but fails contrast as text.
+\definecolor{accent}{HTML}{2071B5}
+
+% Margins - matched to the CV
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedright
+\pagestyle{empty}
+\pdfgentounicode=1
+
+\begin{document}
+
+%----------SENDER----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Seeking Working Student --- Data Engineer $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+    {\small
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+    +49 15565785113 $|$
+    \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany}
+\end{center}
+
+\vspace{2pt}
+{\color{accent}\hrule height 1pt}
+\vspace{16pt}
+
+%----------RECIPIENT----------
+{\small
+Vattenfall Information Services GmbH\\
+Alexandra Weitkus, Recruiting\\
+Chausseestrasse 23\\
+10115 Berlin\\
+Germany
+}
+
+\vspace{14pt}
+
+\hfill {\small Dortmund, 06.09.2026}
+
+\vspace{14pt}
+
+%----------SUBJECT----------
+\textbf{Application: Working Student --- Data Engineer (f/m/d), Berlin \quad $|$ \quad Ref. REF12747M}
+
+\vspace{10pt}
+
+Dear Alexandra Weitkus,
+
+\vspace{6pt}
+
+Plan versus actual only means something if the actuals reconcile to the source. I built a financial controlling data mart for exactly that reason: a synthetic SAP ERP-style general-ledger extract loaded into PostgreSQL, modelled as a star schema with conformed account, cost-centre and period dimensions, and reconciled to control totals by automated SQL tests that run in a CI/CD pipeline on every commit --- so a broken load fails the build instead of quietly arriving in a P\&L report.
+
+Before my MSc I spent a year at Mu Sigma as a Decision Scientist, in Python and SQL every day. I analysed a Fortune-50 client's AWS cloud data estate and designed a storage-tiering approach around real access patterns and data lifecycle, worth a validated projected annual saving of \$1,8 million. Most of that year was the part your ad describes as translating business requirements into technical specifications: sitting with stakeholders, turning what they said they needed into something a developer could build, and aligning with the other developers while it was built.
+
+What draws me to this particular team is where it sits. The clean energy transition is not only an engineering story --- a portfolio shifting from fuel-driven variable cost to capital-heavy generation changes what a P\&L, a forecast and a planning model actually have to represent. Financial Controlling at a company that has been electrifying industry for more than a hundred years and is now rebuilding its own cost structure is not a place where data work is maintenance.
+
+Two honest notes. I have not yet worked in a formal SCRUM team --- I have worked to sprint deadlines and in Git branch-and-review workflows, and would rather learn the ceremonies from a team that runs them properly. And my hands-on cloud experience is AWS, not Azure; I am working through Azure SQL Database and Data Factory now, and the modelling and pipeline concepts carry over.
+
+I am immatriculated at TU Dortmund for the full contract term and available 19 hours per week starting immediately. I am based in Dortmund and would like to ask whether the role can be worked largely remotely with regular on-site days in Berlin. My working language is English; German A1 completed, A2 in progress.
+
+I would like to spend the next twelve months building the pipelines the numbers arrive through.
+
+\vspace{10pt}
+
+Kind regards,
+
+
+Nimesh Jitendra Bhavsar
+
+\end{document}

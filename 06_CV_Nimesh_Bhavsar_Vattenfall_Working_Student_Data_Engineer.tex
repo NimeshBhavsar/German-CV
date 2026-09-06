@@ -1,0 +1,239 @@
+%-------------------------
+% Resume in Latex
+% Author : Nimesh Bhavsar
+% Based off of: https://github.com/NimeshBhavsar/Resume
+% License : MIT
+% Tailored for: Vattenfall Information Services GmbH - Working Student
+%               Data Engineer (f/m/d), Berlin, REF12747M
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{tgpagella}
+\usepackage{libertinus}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+%\usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%----------ACCENT COLOR----------
+% Vattenfall Blue - official primary brand colour.
+% Vattenfall Yellow (#FFDA00) is the other primary colour but fails
+% contrast requirements as text, so the blue is used as the accent.
+\definecolor{accent}{HTML}{2071B5}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.75\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\star$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Seeking Working Student --- Data Engineer $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+     +49 15565785113 $|$
+     \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$ Dortmund, Germany (remote/hybrid, on site in Berlin as required)
+\end{center}
+\vspace{-6pt}
+
+%-----------PROFILE / SUMMARY-----------
+\section{\textbf{Profile}}
+\vspace{4pt}
+\small{Immatriculated MSc Data Science student at TU Dortmund --- \textbf{43 credits completed}, enrolled at a German university for the entire 12-month contract term --- with an MBA in AI \& ML covering \textbf{Business Intelligence} and \textbf{Financial Management}, and one year as a Decision Scientist at Mu Sigma working daily in \textbf{Python} and \textbf{SQL} on cloud data platforms. I build \textbf{ETL/ELT} pipelines into a modelled \textbf{data warehouse}, guard them with automated data tests running in a \textbf{CI/CD} pipeline on \textbf{Git}, and publish the result for \textbf{Power BI}. Available \textbf{19 hours/week, starting immediately, for the full 12 months}. \textbf{Fluent English} (working language); German A1 completed, A2 in progress.}
+\vspace{4pt}
+
+%-----------SKILLS-----------
+\section{{\textbf{Skills}}}
+\resumeItemListStart
+  \resumeItem{\textbf{Programming \& Databases:} \textbf{Python} (pandas, NumPy, SciPy, scikit-learn, PyTorch), \textbf{SQL} (\textbf{PostgreSQL}, DuckDB, SQLite --- joins, aggregation, window functions, CTEs, query tuning), R, Java, C++.}
+  \resumeItem{\textbf{Data Engineering, ETL/ELT \& Data Modelling:} \textbf{ETL/ELT} pipeline design in Python and SQL; \textbf{data warehousing} and \textbf{data modelling} --- star schema, fact and dimension tables, surrogate keys, slowly changing dimensions, staging / validated / rejected layers; Parquet and typed CSV data layers; pipeline scheduling and automation (cron, Airflow); data quality, reconciliation and control-total checks.}
+  \resumeItem{\textbf{Cloud, Version Control \& CI/CD:} \textbf{AWS} cloud data storage, storage tiering and data lifecycle management; \textbf{Git}/GitHub with branching and pull-request review; \textbf{CI/CD} pipelines running the full load and every data test on each commit (GitHub Actions); VS Code. \textbf{Currently learning:} Microsoft \textbf{Azure} data services --- \textbf{Azure SQL Database}, \textbf{Azure Data Factory}, \textbf{Azure Synapse} --- in progress.}
+  \resumeItem{\textbf{BI, Reporting \& Data Visualization:} \textbf{Power BI} (dimensional model, scheduled refresh, dashboard development), \textbf{Tableau}, Plotly, Matplotlib, Seaborn, Streamlit (web-based dashboards); \textbf{MS Excel} (PivotTables, lookups, structured tables); \textbf{KPI} definition, variance and trend reporting.}
+  \resumeItem{\textbf{Financial \& Business Systems:} \textbf{Profit \& Loss} statements, cost-centre and management reporting, budgeting and \textbf{business planning}, financial management, business analytics and managerial economics (MBA coursework); translating business requirements into technical specifications.}
+  \resumeItem{\textbf{Analytics \& AI:} Hypothesis testing (t-test, ANOVA, $\chi^2$), regression, time series, \textbf{A/B testing} and experimental design; supervised learning (Random Forest, \textbf{XGBoost}, SVM), deep learning (PyTorch), Bayesian hierarchical modelling, Monte Carlo simulation; Large Language Models, Enterprise RAG, AI agents for automated document parsing.}
+\resumeItemListEnd
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+  {\href{https://drive.google.com/file/d/13RMTlsidTEFLCmQP5hAM6XNFgOWlJQT5}{\textbf{MuSigma Inc.}} }{Bengaluru, India}
+{Decision Scientist}{July 2024 - July 2025}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{Analyzed a Fortune-50 client \textbf{AWS} cloud data estate and designed a storage-tiering algorithm around real access patterns and \textbf{data lifecycle}, delivering a validated projected annual cost saving of \textbf{\$1,8 Million} --- cloud data platform work measured in money, not megabytes.}
+    \resumeItem{Analyzed stated business requirements and translated them into \textbf{technical specifications}, then built the resulting \textbf{enterprise RAG systems} for a Fortune-50 client in \textbf{Python}, improving retrieval accuracy by \textbf{40\%} through optimized embedding strategies, semantic search and context orchestration, aligning continuously with other developers and business stakeholders.}
+    \resumeItem{Developed \textbf{AI agent} workflows for automated document parsing and intelligent information extraction, replacing a manual pass analysts had been doing by hand and \textbf{reducing manual processing effort by 15\%} --- process optimization delivered through \textbf{automation}.}
+    \resumeItem{Owned the \textbf{quality} gate on automated output: \textbf{A/B tested} embedding models and context windowing strategies and validated each variant statistically before it was relied on, reducing hallucinations and improving factual consistency in enterprise-scale applications.}
+    \resumeItem{Designed and optimized a \textbf{predictive customer churn model} using PyTorch and \textbf{XGBoost}, outperforming existing benchmark models through advanced feature engineering and model tuning to support retention decisions.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+      {\href{https://drive.google.com/file/d/1oS7I4k1XaF4DJGlxWAaO4AW0KdHwUh75}{\textcolor{black}{Technical University Dortmund} }}
+        {Dortmund, NRW, Germany}
+      {Master of Science in Data Science, Current Grade: 2,1} {October 2025- Present}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{43 credits completed} \quad $|$ \quad Immatriculated at a German university for the entire 12-month contract term; Immatrikulationsbescheinigung available on request.}
+      \resumeItem{\textbf{Relevant Coursework}: Industrial Data Science, Data Science for Dynamic Systems, Deep Learning, Applied Bayesian Data Analysis, Monte Carlo Simulation}
+      \resumeItemListEnd
+  \resumeSubheading
+      {\textcolor{black}{Dr. D. Y. Patil University, Pune}}
+        {Pune, India}
+      {Master of Business Administration in AI and ML, CGPA: 9,12/10} {2024 - 2026}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{Relevant Coursework}: \textbf{Business Intelligence}, \textbf{Financial Management}, \textbf{Business Analytics}, Managerial Economics, Operations Management --- the vocabulary of \textbf{Profit \& Loss} statements, budgeting and business planning that financial-systems work is reported in.}
+      \resumeItemListEnd
+\resumeSubheading
+{\href{https://drive.google.com/file/d/1uhJKJk_aMCdEQaJ_YYWTfzUEIzZYQHqD}{\textcolor{black}{Vellore Institute of Technology}}}
+  {Vellore, India}
+  {Bachelor of Technology in Computer Science, CGPA: 8,00/10}{September 2020- May 2024}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework: } \textbf{Database Management}, Programming for Data Science, Artificial Intelligence, Natural Language Processing, Social and Information Networks}
+    \resumeItem{\textbf{Achievement \& Leadership:} Special Achiever award for winning 1st position in an international event organised by \textbf{NASA}; \href{https://drive.google.com/file/d/1NDBjCSFyY7hazB7o_EQTSosphDYL6pyY}{President, SAE Team Infinix (Official NASA HERC Team)} --- led a cross-disciplinary engineering team to a fixed external deadline in iterative build-and-test cycles}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{\textbf{Projects}}
+
+\resumeSubHeadingListStart
+\vspace{4pt}
+\resumeProjectHeading{
+\textbf{\textcolor{accent}{Financial Controlling Data Mart --- Plan vs. Actual Reporting Pipeline}}
+$|$ \emph{Python, SQL/PostgreSQL, Power BI, CI/CD}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built an end-to-end \textbf{ETL/ELT} pipeline over a synthetic, self-generated \textbf{SAP ERP}-style general-ledger extract --- postings across company codes, cost centres, GL accounts and periods, plus a separate budget table standing in for a \textbf{business planning} source --- landing raw files, loading them into \textbf{PostgreSQL} and transforming them in \textbf{SQL}.}
+  \resumeItem{Modelled the \textbf{data warehouse} as a star schema --- fact tables for postings and plan against conformed account, cost-centre, company-code and period dimensions, with surrogate keys and a slowly changing cost-centre hierarchy --- so \textbf{Profit \& Loss} and plan-versus-actual variance can be sliced by any dimension without reshaping the data each time.}
+  \resumeItem{Enforced correctness with automated \textbf{SQL data tests} --- referential integrity, uniqueness on document number, not-null on required fields, and a control-total reconciliation between source extract and fact table --- wired into a \textbf{CI/CD pipeline} (\textbf{Git} and GitHub Actions) that reruns the full load and every test on each commit and fails the build before a broken load can reach a report.}
+  \resumeItem{Published the marts as typed flat outputs sized for a scheduled \textbf{Power BI} refresh, delivering a cost-centre \textbf{P\&L} and budget-variance dashboard, and documented the model in a data dictionary and a check catalogue with thresholds and owners.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Energy-Operations-Forecast}{\textcolor{accent}{Energy Operations Forecast}}}
+$|$ \emph{Energy Market Data Pipeline, KPI Dashboard \& Automated Delivery}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built an end-to-end operational \textbf{data pipeline} over \textbf{9,651 half-hourly records} of electricity price, demand and weather across three market regions, including the cleaning, validation and engineered lag and rolling features the downstream reporting depends on.}
+  \resumeItem{Delivered one pipeline to three consumers: a five-page web-based dashboard with headline \textbf{KPIs} and regional benchmarking, typed flat files sized for a scheduled \textbf{Power BI} refresh, and an \textbf{automated} weekly distribution running on a cron schedule (Airflow DAG included).}
+  \resumeItem{Added an interval-level scenario stress test comparing a baseline against a shocked price and demand case, and isolated the forecast generator behind a documented, swappable interface so the underlying model can be replaced without touching the pipeline, dashboard or delivery layers.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/beverage-market-abm-validation}{\textcolor{accent}{RealGames Simulation Parameter Analysis}}}
+$|$ \emph{API-Driven Analytics Pipeline \& Predictive Modeling}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Implemented a full analytics pipeline over 67 experimental simulation runs executed through the simulator \textbf{API}: factorial experimental design, exploratory and correlation analysis, temporal trend analysis, and predictive modelling with Random Forest and \textbf{XGBoost}.}
+  \resumeItem{Explained the models with \textbf{SHAP} and ALE plots to isolate which levers --- price sensitivity, marketing effectiveness, awareness decay, automation rate --- actually moved market share and revenue, translating model output into concrete recommendations.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+\section{{\textbf{Languages}}}
+\resumeItemListStart
+  \resumeItem{\textbf{English:} Fluent, written and spoken (working language) \quad $|$ \quad \textbf{Hindi:} Native \quad $|$ \quad \textbf{German:} A1 completed, A2 currently in progress}
+\resumeItemListEnd
+
+\end{document}
