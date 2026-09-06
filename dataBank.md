@@ -1250,3 +1250,43 @@ Useful for:
 * Finance, controlling, FP&A and financial-systems-adjacent data roles
 * BI and reporting roles where Power BI sits on top of a modelled warehouse
 * Energy and utilities employers (pairs naturally with Energy Operations Forecast)
+
+### REUSED FOR APPLICATION 07 - required extension (added 06.09.2026)
+
+Project 11 is now the lead project for **two** applications, so it must be built once and
+described two ways:
+
+* **Application 06** - Vattenfall Information Services, Working Student Data Engineer, Berlin.
+  Framed as an ETL/ELT + data warehousing + CI/CD engineering project. Title in CV 06:
+  "Financial Controlling Data Mart - Plan vs. Actual Reporting Pipeline".
+* **Application 07** - Vattenfall Business Area Wind, Working Student Planning, Analysis &
+  Resource Management Offshore, Hamburg, Ref. REF12667W. Framed as a planning/reporting and
+  data-quality project. Title in CV 07: "Planning & Controlling Data Mart - Plan vs. Actual
+  Reporting". Same artefact, business-side vocabulary; Python, PostgreSQL, star schema, CI and
+  GitHub Actions are deliberately NOT named in CV 07's project bullets.
+
+**Extra scope required by Application 07 (+ ~1 day on top of the 4-5 day estimate):**
+
+8. **Excel + Power Query delivery layer.** The Vattenfall Wind ad requires *advanced* knowledge
+   of Microsoft Excel, Power Query and Power BI, and Power Query is the one hard requirement the
+   original Python/SQL scope does not touch. Build:
+   * a Power Query ingest of the raw ledger and budget extracts inside Excel - typing,
+     de-duplication, date normalisation, validation, rejected rows to a visible exceptions
+     table - mirroring what the SQL staging layer does;
+   * an Excel workbook front end over the published mart exports (structured tables,
+     PivotTables, a cost-centre P&L and budget-variance view, conditional formatting on the
+     RAG flags);
+   * a one-page PowerPoint management summary and a Word user guide covering how to refresh
+     and what to do when a check turns red.
+
+   This is the same Power Query / Excel / user-guide craft already specified for Project 9
+   (section 28, Deutsche Boerse tracker), so building it here makes that project cheaper too.
+
+**Claim boundary:** CV 07's skills line claims **advanced Excel and Power Query**. That claim
+rests entirely on this extension. If the Excel/Power Query layer is not built, remove
+"Power Query" and downgrade "Microsoft Excel (advanced)" in CV 07 before sending, and drop the
+"shaped and cleaned the incoming extracts in Power Query and Excel" bullet from the project.
+
+**Also not claimed in CV 07:** no workforce planning, resource allocation, capacity or
+utilisation domain experience, and no offshore wind project delivery experience. Both are real
+gaps against this ad and are deliberately absent from CV 07 and Cover Letter 07.

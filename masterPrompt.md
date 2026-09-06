@@ -126,72 +126,72 @@ Keep all chat analysis under ~400 words total — spend the effort on the docume
 NA
 
 ### Job description:
-Working Student - Data Engineer (f/m/d)
-__vacancyopjusttionswidget.opt-Type of Employment__Part-time
-__vacancyopjusttionswidget.opt-Unit__General Business
-__vacancyopjusttionswidget.opt-Category__IT
-__vacancyopjusttionswidget.opt-Location __Berlin
+
+Working Student Planning, Analysis & Resource Management Offshore (f/m/d)
+__vacancyopjusttionswidget.opt-Type of Employment__Intern
+__vacancyopjusttionswidget.opt-Unit__Wind
+__vacancyopjusttionswidget.opt-Category__Administration
+__vacancyopjusttionswidget.opt-Location __Hamburg
 __vacancyopjusttionswidget.opt-Job Type__Student
 __vacancyopjusttionswidget.opt-Employment Type__Temporary
 __jobinformationwidget.freetext.ExternalReference__
-REF12747M
+REF12667W
 
 Apply
 Save
 Share
-Do you want to be part of the clean energy transition and make a real impact through data?
+Are you ready to contribute to the energy transition while building valuable experience in workforce planning, analytics and digital innovation? As a Working Student Planning, Analysis & Resource Management Offshore (f/m/d), you will support our offshore wind project delivery organization and play a role in helping teams plan resources effectively, improve reporting processes and leverage data-driven insights. Working closely with experienced colleagues, you will gain hands-on experience with Power BI, automation and AI-supported solutions while contributing to projects that help shape the future of renewable energy.
 
-Our Vatttenfall Information Services GmbH is looking for a 
+About Business Area Wind
 
-Working Student - Data Engineer (f/m/d)
+At Vattenfall, Business Area Wind develops, builds and operates wind farms onshore and offshore to accelerate the growth of renewable energy. We combine international expertise with innovative thinking to deliver world-class projects and support a more sustainable energy system. Every day, our teams contribute to making our vision a reality: there is a way.
 
-located in Berlin and starting as soon as possible.
+Your role
 
-As a Working Student - Data Engineer at Vattenfall, you’ll be part of an agile SCRUM/KANBAN team working with advanced analytics tools across various financial systems to solve complex issues, collaborating closely with Financial Controlling stakeholders. You will support the development and operation of modern data platforms and analytics solutions. You will work closely with data engineers, BI developers, and business stakeholders to enable reliable, scalable, and transparent data solutions.
+As part of the Planning, Analysis & Resource Management team, you will support project managers and resource management specialists in planning, reporting and continuous improvement activities. You will have the opportunity to work with data, digital tools and business processes that support offshore wind project delivery in an international environment.
 
-Your responsibilities
+Your responsibilities will include:
 
-Support the development and maintenance of data pipelines using modern ETL/ELT approaches
-Assist in analytics and BI solutions within the Microsoft Azure ecosystem (e.g. Azure Synapse, SQL Pools, Azure SQL Database, PostgreSQL, Snowflake, Databricks, Data Factory)
-Contribute to product and data solution development using Python and SQL
-Support data modelling and data warehousing activities
-Work with version control and CI/CD pipelines (e.g. Azure DevOps, Git)
-Collaborate in agile development teams and actively participate in sprint ceremonies
-Analyze business requirements and translate them into technical / IT specifications, proactively aligning with other developers
-Location  
-Berlin 
+Supporting workforce planning and resource management processes through data preparation, analysis and reporting.
+Assisting in the development and maintenance of reporting solutions, dashboards and management information.
+Supporting the continuous improvement of resource management tools and business processes.
+Contributing to data quality reviews and helping ensure the reliability of planning and reporting data.
+Assisting with digitalisation, automation and AI-related initiatives that improve ways of working.
+Collaborating with colleagues across functions and countries to support effective project delivery.
+Helping transform data into meaningful insights that support decision-making and long-term planning.
+What makes this position special? You will gain hands-on experience in offshore wind project delivery while working with Power BI, automation and AI initiatives in an international environment. At the same time, you will contribute to projects that support the expansion of renewable energy across Europe.
 
 
 Qualifications
 
-Your profile / who are you? 
+You are curious, eager to learn and enjoy working with data, processes and digital tools. You communicate clearly, work in a structured manner and appreciate collaborating with colleagues from different backgrounds and disciplines.
 
-immatriculated student at a german university
-Experience or strong interest in analytics, BI, and data engineering, ideally in a cloud environment
-Good programming skills in Python and SQL
-Basic understanding of data warehousing and data modelling concepts
-Familiarity with CI/CD pipelines, Git, and agile ways of working
-Strong communication skills in written and spoken English
-Curious, proactive mindset with the ability to ask questions and seek guidance when needed
-Strong motivation to learn Power BI dashboard development and data visualization
-Interest in understanding industry and financial systems, such as SAP ERP, IAM, EAM, SCADA, Profit & Loss statements, and business planning tools
+We are looking for someone who:
+
+Is currently enrolled in a Bachelor's or Master's programme in Business Administration, Economics, Engineering, Information Systems, Data Analytics or a related field.
+Is fluent in English, both written and spoken.
+Is available to work up to 20 hours per week during the semester and up to 40 hours per week during non-lecture periods.
+Has advanced knowledge of Microsoft Excel, Power Query and Power BI.
+Enjoys working with data, identifying patterns and supporting informed decision-making.
+Demonstrates a careful approach to data quality and reporting accuracy.
+Has an interest in digital tools, automation and process improvement.
+Has an interest in AI-supported tools and new ways of working.
+Communicates effectively with different stakeholders and enjoys working together in an international environment.
+Organises tasks in a structured and reliable way.
+Experience with Microsoft 365 tools is considered an advantage.
+
 
 Additional Information
 
-Our offer 
-
-Hands-on experience in a professional data engineering environment
-Exposure to modern cloud-based data platforms and real business use cases
-Close collaboration with experienced developers and data professionals
-A flexible working student role alongside your studies
 More Information 
 
-Starting date: as soon as possible
-Working hours: 19 hours/week
-Contract term: 12 months
-We kindly request that you do not send applications by any means other than via our website as we cannot guarantee that we will be able to process applications that are not made via our website. 
- 
-For more information about the recruitment process you are welcome to contact our recruiter Alexandra Weitkus via alexandramichelle.weitkus@vattenfall.de.
+Start date: As soon as possible
+Location: Hamburg, Germany
+Working time: Up to 20 hours per week during term time, up to 40 hours per week during non-lecture periods
+Duration: Minimum 6 months
+Please send us your complete application documents – cover letter, CV and certificates as well as your current certificate of enrolment by latest 21.09.2026.
+
+Please apply via our website, as applications sent by other means cannot be considered. For questions regarding applications, feel free to contact our recruiter Sabrina Parsons via mail: sabrina.parsons@vattenfall.de. 
 
 At Vattenfall we are convinced that diversity contributes to build a more profitable and attractive company and we strive to be good role model regarding diversity. Vattenfall works actively for all employees to have the same opportunities and rights regardless of gender, ethnicity, age, transgender identity or expression, religion or other belief, disability or sexual orientation.
 
@@ -202,8 +202,7 @@ We look forward to receiving your application!
 
 Company Description
 
-Vattenfall is a European energy company with approximately 21 000 employees. For more than 100 years we have electrified industries, supplied energy to people’s homes and modernized our way of living through innovation and cooperation. We are looking for talented individuals who, in addition to their passion for their own role, also have strong team spirit and want to contribute to supporting a meaningful corporate mission. 
-
+Vattenfall is a leading European energy service provider that has been supplying companies and private households with energy for over 100 years and modernizes our lives through innovation and cooperation. Now, we want to accelerate fossil free living with the power of renewables. For this reason, we are driving the transition to a more sustainable energy system by increasing growth in the generation of renewable energies as well as more climate-friendly energy solutions for our customers.
 
 ### Current CV:
 ./main.tex
