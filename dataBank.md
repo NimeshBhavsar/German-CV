@@ -1290,3 +1290,32 @@ rests entirely on this extension. If the Excel/Power Query layer is not built, r
 **Also not claimed in CV 07:** no workforce planning, resource allocation, capacity or
 utilisation domain experience, and no offshore wind project delivery experience. Both are real
 gaps against this ad and are deliberately absent from CV 07 and Cover Letter 07.
+
+### DECISION 06.09.2026 - Excel/Power Query extension DECLINED, CV 07 stripped
+
+Nimesh declined the +1 day Excel/Power Query delivery layer described above. Item 8 is therefore
+**not** part of the build, and CV 07 / Cover Letter 07 were edited to remove every claim resting
+on it:
+
+* Profile: "MS Excel, Power Query and Power BI" -> "MS Excel and Power BI".
+* Skills, Reporting/BI line: "Microsoft Excel (advanced --- Power Query, PivotTables, ...)"
+  -> "Microsoft Excel (data analysis, PivotTables, ...)", matching the level already used in
+  CV 05.
+* Skills, Data Preparation line: "Power Query and Excel for shaping and cleaning" ->
+  "Excel and Python ... for shaping, cleaning and validation".
+* Project tool line: "Excel, Power Query, Power BI, SQL" -> "Power BI, SQL, Plan vs. Actual
+  Reporting".
+* Project bullet 2: Power Query/Excel shaping -> "a staged validation layer".
+* Project bullet 4: dropped the Excel workbook and the one-page management summary; kept the
+  Power BI dashboard, data dictionary, check catalogue and user guide, all of which are in the
+  base Project 11 scope.
+* Cover Letter: "shaped in Power Query" -> "validated on the way in".
+
+**Consequence to remember:** Power Query and advanced Excel are now open, unaddressed gaps
+against the Vattenfall Wind ad, which names them as an advanced requirement. Application 07 is
+being sent knowing this. Project 11's base scope (Python, PostgreSQL, star schema, SQL tests,
+GitHub Actions, Power BI, documentation) is unchanged and still must be built before either
+Application 06 or 07 is sent.
+
+If the Excel/Power Query layer is ever built after all, item 8 above is the spec and the six
+edits listed here are what to reverse.
