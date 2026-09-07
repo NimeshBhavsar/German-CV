@@ -1384,10 +1384,14 @@ frontend gap and the "AI implementation you can show me" gap in one build.
 * Do NOT claim: real ABP data, real ABP or any customer's furnace manuals, production or
   shop-floor use, any accuracy, retrieval-quality, time-saving or adoption figure that is not
   actually measured and recorded in the repo.
-* **No Go and no Angular claim.** Both are named in the ABP ad and both are real, open gaps.
-  CV 08 deliberately does not claim either, and Cover Letter 08 states the gap openly
-  ("I have not written Go or Angular"). If Go is ever actually started, a single labelled
-  "Currently learning" line may be added to the CV skills section - not before.
+* **No Go claim.** Go is named in the ABP ad and is a real, open gap. CV 08 does not claim it;
+  Cover Letter 08 handles it in one forward-looking line. If Go is ever actually started, a
+  single labelled "Currently learning" line may be added to the CV skills section - not before.
+* **SUPERSEDED 07.09.2026:** an earlier version of this boundary also excluded Angular and
+  treated React as resting solely on this build. Nimesh then confirmed real prior experience in
+  React, Angular, TypeScript, JavaScript, HTML/CSS, Python web frameworks and Node.js/Express
+  (see section 32), so those are independent claims now. This project remains supporting
+  evidence and must still be built, because both documents describe it as existing.
 * **Docker was deliberately left out of scope** to keep the build at 4-5 days, and is
   therefore absent from CV 08's skills line.
 * The maintenance log is explicitly synthetic. If asked in interview, lead with that.
@@ -1416,3 +1420,51 @@ Useful for:
 Nimesh confirmed he uses **Claude Code and Cursor AI regularly** for his own development.
 This supports the "AI-Assisted Development" skills line in CV 08 and the corresponding
 cover-letter sentence, and is reusable in future applications that name AI coding tools.
+
+---
+
+# 32. Web Development Skills (CONFIRMED 07.09.2026)
+
+These were missing from section 5 (Technical Skills) entirely, which caused CV 08 to be drafted
+far too defensively on the first pass. Nimesh confirmed on 07.09.2026 that he has actually
+written code in all of the following. They are real claims, not planned or in-progress items,
+and they are available to every future application.
+
+## Frontend
+
+* HTML5
+* CSS
+* JavaScript (ES6+)
+* TypeScript
+* React (components, hooks, state, routing, consuming REST APIs)
+* Angular
+
+## Backend / Server-Side
+
+* Python web frameworks (FastAPI, Flask)
+* Node.js / Express
+* REST API design (typed request and response models)
+* Databases and APIs generally: SQL schema design, ORMs, authentication flows
+* OAuth2 authorization-code flow with PKCE (also evidenced in the Energy Operations Forecast repo)
+
+## Consequence for the CV backlog
+
+Before this was recorded, CV 08's React and TypeScript claims rested entirely on the unbuilt
+Furnace Ops Assistant (section 31). They no longer do - they rest on real prior experience,
+and the project is now supporting evidence rather than the sole support. The project should
+still be built, because CV 08 and Cover Letter 08 both describe it as an existing artefact.
+
+## Remaining genuine gap against the ABP ad
+
+**Go.** Not written, not started. CV 08 does not claim it. Cover Letter 08 handles it in one
+forward-looking line ("Go would be new to me, and going by the languages I already write, that
+is the part of a project I enjoy most"), which Nimesh chose over both silence and an open
+admission of the gap.
+
+## Style preference recorded 07.09.2026
+
+Nimesh does not want em dashes ("---") in generated documents. Use a single keyboard hyphen
+("-") instead, or restructure the sentence. He also flagged that the first draft of CV 08 and
+Cover Letter 08 read as blunt and slow to the point, and that an opening which foregrounds a
+weakness ("Before I ever wrote a line of frontend code") is the wrong register. Lead with
+capability.
