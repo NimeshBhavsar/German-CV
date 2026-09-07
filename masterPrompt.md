@@ -56,6 +56,8 @@ From the job ad, extract:
 
 ## Step 3 — Build the CV
 
+**English or German:** write in polished and gramatically correct english language in full sentences.
+
 **Section order** (unless my current CV clearly differs):
 Header/contact + photo → Headline → Summary → Skills → Education → Work Experience → Selected Projects → Certificates (only if relevant) → Languages (separate section).
 
@@ -75,6 +77,8 @@ Header/contact + photo → Headline → Summary → Skills → Education → Wor
 ---
 
 ## Step 4 — Cover Letter (1 page, German business style)
+
+**English or German:** write in polished and gramatically correct english language in full sentences.
 
 **Language:** same language as the job ad; if the ad is in German but doesn't require German B1+, ask me whether I want German, English, or both.
 
@@ -127,82 +131,37 @@ NA
 
 ### Job description:
 
-Working Student Planning, Analysis & Resource Management Offshore (f/m/d)
-__vacancyopjusttionswidget.opt-Type of Employment__Intern
-__vacancyopjusttionswidget.opt-Unit__Wind
-__vacancyopjusttionswidget.opt-Category__Administration
-__vacancyopjusttionswidget.opt-Location __Hamburg
-__vacancyopjusttionswidget.opt-Job Type__Student
-__vacancyopjusttionswidget.opt-Employment Type__Temporary
-__jobinformationwidget.freetext.ExternalReference__
-REF12667W
+At ABP Induction Systems GmbH, we support energy-intensive industries worldwide, such as foundries and steel mills, in becoming less dependent on fossil fuels and achieving significant energy savings. As pioneers in digital solutions, we value diversity within our team and an agile working method. With us, you have the opportunity to collaborate on innovative projects and take on responsibility directly. We are currently seeking a [position title] for our Dortmund location, starting as soon as possible.
 
-Apply
-Save
-Share
-Are you ready to contribute to the energy transition while building valuable experience in workforce planning, analytics and digital innovation? As a Working Student Planning, Analysis & Resource Management Offshore (f/m/d), you will support our offshore wind project delivery organization and play a role in helping teams plan resources effectively, improve reporting processes and leverage data-driven insights. Working closely with experienced colleagues, you will gain hands-on experience with Power BI, automation and AI-supported solutions while contributing to projects that help shape the future of renewable energy.
-
-About Business Area Wind
-
-At Vattenfall, Business Area Wind develops, builds and operates wind farms onshore and offshore to accelerate the growth of renewable energy. We combine international expertise with innovative thinking to deliver world-class projects and support a more sustainable energy system. Every day, our teams contribute to making our vision a reality: there is a way.
-
-Your role
-
-As part of the Planning, Analysis & Resource Management team, you will support project managers and resource management specialists in planning, reporting and continuous improvement activities. You will have the opportunity to work with data, digital tools and business processes that support offshore wind project delivery in an international environment.
-
-Your responsibilities will include:
-
-Supporting workforce planning and resource management processes through data preparation, analysis and reporting.
-Assisting in the development and maintenance of reporting solutions, dashboards and management information.
-Supporting the continuous improvement of resource management tools and business processes.
-Contributing to data quality reviews and helping ensure the reliability of planning and reporting data.
-Assisting with digitalisation, automation and AI-related initiatives that improve ways of working.
-Collaborating with colleagues across functions and countries to support effective project delivery.
-Helping transform data into meaningful insights that support decision-making and long-term planning.
-What makes this position special? You will gain hands-on experience in offshore wind project delivery while working with Power BI, automation and AI initiatives in an international environment. At the same time, you will contribute to projects that support the expansion of renewable energy across Europe.
-
-
-Qualifications
-
-You are curious, eager to learn and enjoy working with data, processes and digital tools. You communicate clearly, work in a structured manner and appreciate collaborating with colleagues from different backgrounds and disciplines.
-
-We are looking for someone who:
-
-Is currently enrolled in a Bachelor's or Master's programme in Business Administration, Economics, Engineering, Information Systems, Data Analytics or a related field.
-Is fluent in English, both written and spoken.
-Is available to work up to 20 hours per week during the semester and up to 40 hours per week during non-lecture periods.
-Has advanced knowledge of Microsoft Excel, Power Query and Power BI.
-Enjoys working with data, identifying patterns and supporting informed decision-making.
-Demonstrates a careful approach to data quality and reporting accuracy.
-Has an interest in digital tools, automation and process improvement.
-Has an interest in AI-supported tools and new ways of working.
-Communicates effectively with different stakeholders and enjoys working together in an international environment.
-Organises tasks in a structured and reliable way.
-Experience with Microsoft 365 tools is considered an advantage.
-
-
-Additional Information
-
-More Information 
-
-Start date: As soon as possible
-Location: Hamburg, Germany
-Working time: Up to 20 hours per week during term time, up to 40 hours per week during non-lecture periods
-Duration: Minimum 6 months
-Please send us your complete application documents – cover letter, CV and certificates as well as your current certificate of enrolment by latest 21.09.2026.
-
-Please apply via our website, as applications sent by other means cannot be considered. For questions regarding applications, feel free to contact our recruiter Sabrina Parsons via mail: sabrina.parsons@vattenfall.de. 
-
-At Vattenfall we are convinced that diversity contributes to build a more profitable and attractive company and we strive to be good role model regarding diversity. Vattenfall works actively for all employees to have the same opportunities and rights regardless of gender, ethnicity, age, transgender identity or expression, religion or other belief, disability or sexual orientation.
-
-The security of Vattenfall and its employees is essential. For that reason, a pre-employment screening will be part of your recruitment process. The screening is based on the role you will fulfill within Vattenfall. The screening will be performed by a third party, DISA. 
+Working student (m/f/d) in the digitization department
+Part-time
  
-We look forward to receiving your application! 
-
-
-Company Description
-
-Vattenfall is a leading European energy service provider that has been supplying companies and private households with energy for over 100 years and modernizes our lives through innovation and cooperation. Now, we want to accelerate fossil free living with the power of renewables. For this reason, we are driving the transition to a more sustainable energy system by increasing growth in the generation of renewable energies as well as more climate-friendly energy solutions for our customers.
+Hybrid
+ 
+Kanalstraße 25, 44147 Dortmund
+ 
+No professional experience
+ 
+17.08.26
+Your tasks
+Support in the day-to-day business of the digitization department : You will work on diverse development projects, from the frontend (React, Angular) to the backend (Go, Python or other languages).
+Participation in practical projects : You will be actively involved in our ongoing digitization and AI projects and can thus gain valuable experience.
+Opportunity for thesis writing : Write your bachelor's or master's thesis in one of our projects and benefit from close collaboration with experienced developers.
+Agile teamwork : In our team of up to 5 developers (plus external partners), we exchange ideas on an equal footing, are open to experimentation, and make decisions together.
+Your profile
+Studies in the field of information technology or computer engineering (or a comparable qualification).
+Interest in programming (frontend or backend) and ideally some initial experience with AI implementations.
+No special prior knowledge is required – we place more value on curiosity, willingness to learn and openness to new things.
+Soft skills : Communication and teamwork skills, as well as a willingness to learn new technologies.
+Availability : 20 hours per week, more possible during semester breaks by arrangement. Location: Dortmund with the option to work from home.
+What we offer
+Flexibility : Flexible working hours, home office options and an open-minded, family-like team.
+Work equipment: A notebook and iPad are as much a part of your equipment as access to modern AI tools - Claude Code, Codex and Cursor AI are available for your development work.
+Practical relevance : Direct integration into our core projects with real application scenarios – your contribution counts from the very beginning.
+Agile working environment : Short decision-making processes, flat hierarchies and a team that enjoys experimentation.
+Personal development : Professional guidance and support for your bachelor's or master's thesis, as well as regular team and company events.
+Sustainable perspective : Actively contribute to making energy-intensive industries less dependent on fossil fuels and shaping a more environmentally friendly future.
+Diversity : We live a diverse, open corporate culture in which every opinion counts and is respected.
 
 ### Current CV:
 ./main.tex

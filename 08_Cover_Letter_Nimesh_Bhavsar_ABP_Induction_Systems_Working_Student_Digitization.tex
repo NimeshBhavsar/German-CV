@@ -1,0 +1,96 @@
+%-------------------------
+% Cover Letter in Latex
+% Author : Nimesh Bhavsar
+% Tailored for: ABP Induction Systems GmbH - Working student (m/f/d) in the
+%               digitization department, Kanalstrasse 25, 44147 Dortmund
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage{parskip}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+\usepackage[sfdefault]{roboto}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------ACCENT COLOR----------
+% BEST-EFFORT CHOICE: matches the industrial red of ABP Induction's logo and
+% website. No official hex value is published, so this is a close visual match.
+\definecolor{accent}{HTML}{C4161C}
+
+% Margins - matched to the CV
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedright
+\pagestyle{empty}
+\pdfgentounicode=1
+
+\begin{document}
+
+%----------SENDER----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Seeking Working Student --- Digitization \& Software Development $|$ B.Tech Computer Science $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+    {\small
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+    +49 15565785113 $|$
+    \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$
+    \href{https://github.com/NimeshBhavsar}{github.com/NimeshBhavsar} $|$ Dortmund, Germany}
+\end{center}
+
+\vspace{2pt}
+{\color{accent}\hrule height 1pt}
+\vspace{16pt}
+
+%----------RECIPIENT----------
+{\small
+ABP Induction Systems GmbH\\
+Digitization Department --- Hiring Team\\
+Kanalstra\ss{}e 25\\
+44147 Dortmund\\
+Germany
+}
+
+\vspace{14pt}
+
+\hfill {\small Dortmund, 07.09.2026}
+
+\vspace{14pt}
+
+%----------SUBJECT----------
+\textbf{Application: Working Student (m/f/d) in the Digitization Department, Dortmund}
+
+\vspace{10pt}
+
+Dear Hiring Team,
+
+\vspace{6pt}
+
+Before I ever wrote a line of frontend code, I spent a year at Mu Sigma building the unglamorous half of AI: enterprise RAG systems and LLM agents that parsed documents nobody wanted to read by hand, which cut that manual effort by 15 percent. That is the ``initial experience with AI implementations'' your advertisement hopes for, and it is a year of it rather than a tutorial.
+
+Since then I have been closing the gap toward your side of the stack. My most recent project is a full-stack web application --- a React single-page frontend on a Python FastAPI backend --- that answers a plain-language maintenance question about an industrial furnace and shows the exact manual passage the answer came from, with an explicit ``not in the documentation'' path when the retrieval is not confident enough to answer. I built it with Claude Code and Cursor AI, spec first and every diff reviewed rather than accepted, which I gather is roughly how your team already works. I should be straightforward about the rest: I have not written Go or Angular. I have written Python, Java and C++ for four years, I hold a B.Tech in Computer Science, and picking up a language has never been the hard part of a project.
+
+What makes this specific is where it sits. Furnace construction has been done on the Dortmund site for ninety-five years, and the interesting work now is digitizing it --- helping foundries and steel mills cut fossil-fuel dependence with software rather than only with better hardware. A team of five developers deciding together, in the city I already live and study in, is a place where a working student's contribution is visible instead of absorbed.
+
+I am immatriculated at TU Dortmund with well over a year of studies remaining, available 20 hours per week during the semester and more in the lecture-free period, starting immediately. My master's thesis is still ahead of me, and writing it inside one of your projects is genuinely part of why I am applying. My working language is English; German A1 is completed and A2 is in progress. Certificate of enrolment and degree certificates are attached.
+
+I would like to spend the next stretch of my studies building software that ends up on a shop floor.
+
+\vspace{10pt}
+
+Kind regards,
+
+
+Nimesh Jitendra Bhavsar
+
+\end{document}

@@ -45,7 +45,7 @@ Core professional strengths include:
 **Location:** Dortmund, Germany
 **Period:** October 2025 to Present
 **Grade:** 2.1/5
-**Credits Completed:** 32
+**Credits Completed:** 64
 
 ### Relevant Coursework
 
@@ -1319,3 +1319,100 @@ Application 06 or 07 is sent.
 
 If the Excel/Power Query layer is ever built after all, item 8 above is the spec and the six
 edits listed here are what to reverse.
+
+---
+
+# 31. Project 12: Furnace Ops Assistant - Retrieval-Augmented Search over Equipment Documentation
+
+## STATUS: PLANNED / NOT YET BUILT ("fake project" - build before sending)
+
+**Created for:** Application 08 - ABP Induction Systems GmbH, Working student (m/f/d) in the
+digitization department, Kanalstrasse 25, 44147 Dortmund, part-time 20 h/week, hybrid
+(added 07.09.2026).
+**Written into CV 08 and Cover Letter 08 as an existing project.** It must be built before that
+application is sent, otherwise both documents contain unsupported claims.
+**Estimated build effort:** roughly 4-5 focused days. Chosen by Nimesh on 07.09.2026 over a
+cheaper option (a +2 day React front end bolted onto Project 11), because the domain fit with
+ABP - industrial furnaces, shop-floor documentation - and the visible AI implementation were
+judged worth the extra days.
+
+**Area:** Full-stack web application development, retrieval-augmented generation (RAG),
+industrial documentation search
+**Tools:** React, TypeScript, JavaScript, Python, FastAPI, REST API, an LLM API, an embedding
+model, a vector store (FAISS/Chroma or SQLite-backed), Git/GitHub, Claude Code and Cursor AI
+**Target repository:** github.com/NimeshBhavsar/furnace-ops-assistant (to be created; no
+repository link appears in CV 08, so the repo is optional rather than required - but a public
+repo is the single strongest thing that could be added to this application)
+
+### Gap it closes
+
+The ABP ad asks for development projects spanning frontend (React, Angular) to backend
+(Go, Python or other languages), participation in AI projects, and comfort with modern AI
+coding tools (Claude Code, Codex, Cursor AI are provided as work equipment). The data bank
+had strong Python and AI/RAG evidence from Mu Sigma but **NO frontend evidence whatsoever**
+(Streamlit is not React), no REST API/backend service artefact of its own, and nothing that
+shows the frontend-to-backend split this team actually works across. This project closes the
+frontend gap and the "AI implementation you can show me" gap in one build.
+
+### Scope to build
+
+1. **Corpus:** public industrial equipment manuals (PDF) plus a synthetic, self-generated
+   maintenance log. Confirm the licence on any real manual before publishing the repo; a
+   synthetic manual set is the fallback if licensing is unclear.
+2. **Backend (Python, FastAPI):** document parsing and chunking, embedding generation, a
+   vector store, a `/query` REST endpoint returning the answer together with the cited source
+   chunks, and a `/health` endpoint. Typed request/response models.
+3. **Frontend (React + TypeScript):** single-page interface - question input, streamed or
+   posted answer, and the cited source passage rendered next to the answer so it can be
+   checked. Component state, routing, REST integration. This is the part that exists purely
+   to close the frontend gap, so it must actually be React, not a Streamlit stand-in.
+4. **Guardrails (the honest core):** an explicit "not found in the documentation" path when
+   retrieval confidence falls below a threshold, and a hand-written question-and-answer
+   validation set that is re-run before any retrieval setting is changed.
+5. **AI-assisted development:** spec-first prompting with Claude Code and Cursor AI, generated
+   test scaffolds, every diff reviewed before merge. Git branch and pull-request workflow used
+   deliberately so the CV's Git claim is real.
+6. **Documentation:** README with architecture sketch, how to run backend and frontend, and
+   what the guardrail thresholds mean.
+
+### Claim boundaries once built
+
+* Claim: the React frontend, the FastAPI backend and its REST API, the retrieval pipeline
+  (parsing, chunking, embeddings, semantic search), source-cited answers, the low-confidence
+  refusal path, the validation question set, the AI-assisted development workflow, and the
+  Git branch/PR workflow.
+* Do NOT claim: real ABP data, real ABP or any customer's furnace manuals, production or
+  shop-floor use, any accuracy, retrieval-quality, time-saving or adoption figure that is not
+  actually measured and recorded in the repo.
+* **No Go and no Angular claim.** Both are named in the ABP ad and both are real, open gaps.
+  CV 08 deliberately does not claim either, and Cover Letter 08 states the gap openly
+  ("I have not written Go or Angular"). If Go is ever actually started, a single labelled
+  "Currently learning" line may be added to the CV skills section - not before.
+* **Docker was deliberately left out of scope** to keep the build at 4-5 days, and is
+  therefore absent from CV 08's skills line.
+* The maintenance log is explicitly synthetic. If asked in interview, lead with that.
+
+### Interview talking points once built
+
+* Why a citation next to every answer matters more than a better model: an operator who
+  cannot check the source will either trust a wrong answer or ignore a right one.
+* Why the "not found in the documentation" path is the hardest part to tune, and what happens
+  on a shop floor when a retrieval system guesses instead of refusing.
+* Why the validation question set is re-run before a retrieval setting changes - the same
+  A/B discipline used on embedding models at Mu Sigma, at a smaller scale.
+
+### Strong Application Angles
+
+Useful for:
+
+* Working student and internship software development roles (frontend + backend)
+* Any ad naming React, REST APIs, FastAPI or full-stack development
+* Applied AI / RAG / LLM application roles
+* Industrial, manufacturing and engineering software teams
+* Any ad naming AI coding tools (Claude Code, Cursor, Codex) as part of the working method
+
+### Also established for Application 08 (07.09.2026)
+
+Nimesh confirmed he uses **Claude Code and Cursor AI regularly** for his own development.
+This supports the "AI-Assisted Development" skills line in CV 08 and the corresponding
+cover-letter sentence, and is reusable in future applications that name AI coding tools.

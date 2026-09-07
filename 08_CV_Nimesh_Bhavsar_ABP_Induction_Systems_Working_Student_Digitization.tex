@@ -1,0 +1,244 @@
+%-------------------------
+% Resume in Latex
+% Author : Nimesh Bhavsar
+% Based off of: https://github.com/NimeshBhavsar/Resume
+% License : MIT
+% Tailored for: ABP Induction Systems GmbH - Working student (m/f/d) in the
+%               digitization department, Kanalstrasse 25, 44147 Dortmund,
+%               part-time 20 h/week, hybrid
+% Positioning : Computer Science graduate who already ships AI implementations,
+%               now moving across the frontend/backend split this team works on
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{tgpagella}
+\usepackage{libertinus}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[scaled]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+%\usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+%----------ACCENT COLOR----------
+% BEST-EFFORT CHOICE: ABP Induction's logo mark and website use a strong
+% industrial red. No official hex code is published on abpinduction.com, so
+% this is a close visual match rather than a verified brand value.
+% Swap to a professional dark blue (2B4C7E) if a verified value is preferred.
+\definecolor{accent}{HTML}{C4161C}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{accent}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.75\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\star$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Nimesh Jitendra Bhavsar}\\ \vspace{4pt}
+    {\color{accent}\textbf{\small Seeking Working Student --- Digitization \& Software Development $|$ B.Tech Computer Science $|$ MSc Data Science, TU Dortmund}}\\ \vspace{5pt}
+
+    \href{mailto:contact@nimeshbhavsar.me}{contact@nimeshbhavsar.me} $|$
+     +49 15565785113 $|$
+     \href{https://nimeshbhavsar.me}{www.nimeshbhavsar.me} $|$
+    \href{https://www.linkedin.com/in/nimesh-bh/}{linkedin.com/in/nimesh-bh/} $|$
+    \href{https://github.com/NimeshBhavsar}{github.com/NimeshBhavsar} $|$ Dortmund, Germany
+\end{center}
+\vspace{-6pt}
+
+%-----------PROFILE / SUMMARY-----------
+\section{\textbf{Profile}}
+\vspace{4pt}
+\small{\textbf{Computer Science graduate} (B.Tech) currently doing an \textbf{MSc in Data Science at TU Dortmund}, living in Dortmund. One year as a Decision Scientist at Mu Sigma spent building \textbf{AI implementations} that went into real use --- \textbf{enterprise RAG} systems and \textbf{AI agents} for automated document processing, written in \textbf{Python}, which cut manual processing effort by \textbf{15\%}. Most recently I built a \textbf{full-stack web application} with a \textbf{React} frontend on a \textbf{Python (FastAPI)} backend, so I work across the same frontend-to-backend split this team does. I develop with \textbf{Claude Code and Cursor AI} daily. Available \textbf{20 h/week during the semester and more in the lecture-free period, starting immediately}, and interested in writing my \textbf{master's thesis} in one of your projects. \textbf{Fluent English} (working language); German A1 completed, A2 in progress.}
+\vspace{4pt}
+
+%-----------SKILLS-----------
+\section{{\textbf{Skills}}}
+\resumeItemListStart
+  \resumeItem{\textbf{Programming \& Software Development:} \textbf{Python} (primary), Java, C++, SQL, R; JavaScript/TypeScript; \textbf{React} (component state, routing, REST integration); \textbf{REST API} development with \textbf{FastAPI}; OAuth2 authorization-code flow with PKCE; \textbf{Git/GitHub} with branch and pull-request workflow; VS Code.}
+  \resumeItem{\textbf{AI Implementations:} \textbf{Enterprise RAG} --- document chunking, embedding models, semantic search, context orchestration, source-cited answers; \textbf{AI agents} for automated document parsing and information extraction; \textbf{LLM APIs} and prompt design; guardrails against hallucination; A/B testing of embedding and context strategies; \textbf{PyTorch}, deep learning, neural networks.}
+  \resumeItem{\textbf{AI-Assisted Development:} Daily development with \textbf{Claude Code} and \textbf{Cursor AI} --- spec-first prompting, generated test scaffolds, reviewed diffs rather than accepted ones.}
+  \resumeItem{\textbf{Backend \& Data:} SQL, pandas, NumPy, SciPy, scikit-learn, XGBoost; data pipelines and scheduled jobs (cron, Airflow); Parquet and typed CSV layers; web scraping and HTML parsing; input validation with a visible exceptions path; AWS storage tiering.}
+  \resumeItem{\textbf{Ways of Working:} Cross-functional collaboration with stakeholders and developers across countries; translating stated requirements into \textbf{technical specifications}; \textbf{technical documentation} --- data dictionaries, READMEs and user guides; experimental design and A/B testing to check whether a change actually improved anything.}
+\resumeItemListEnd
+\vspace{2pt}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+  {\href{https://drive.google.com/file/d/13RMTlsidTEFLCmQP5hAM6XNFgOWlJQT5}{\textbf{MuSigma Inc.}} }{Bengaluru, India}
+{Decision Scientist}{July 2024 - July 2025}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{Developed \textbf{AI agent} workflows for automated document parsing and intelligent information extraction using specialized LLM agents, replacing a manual pass analysts had been doing by hand and \textbf{reducing manual processing effort by 15\%}.}
+    \resumeItem{Built \textbf{enterprise RAG systems} in \textbf{Python} for a Fortune-50 client, \textbf{improving retrieval accuracy by 40\%} through optimized embedding strategies, semantic search and context orchestration.}
+    \resumeItem{Conducted \textbf{A/B testing} on embedding models and context windowing strategies to reduce hallucinations and improve factual consistency in enterprise-scale LLM applications --- experimenting first, then keeping only what measurably worked.}
+    \resumeItem{Designed and optimized a \textbf{predictive customer churn model} using \textbf{PyTorch} and \textbf{XGBoost}, outperforming existing benchmark models through advanced feature engineering and model tuning.}
+    \resumeItem{Analyzed a Fortune-50 client's AWS cloud data estate and implemented an efficient \textbf{storage tiering algorithm}, delivering a validated projected annual cost saving of \textbf{\$1,8 Million}.}
+    \resumeItem{Collaborated across functions and countries throughout, turning what stakeholders described into technical specifications and then into the applications that were delivered.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+\vspace{6pt}
+  \resumeSubheading
+      {\href{https://drive.google.com/file/d/1oS7I4k1XaF4DJGlxWAaO4AW0KdHwUh75}{\textcolor{black}{Technical University Dortmund} }}
+        {Dortmund, NRW, Germany}
+      {Master of Science in Data Science, Current Grade: 2,1} {October 2025- Present}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{\textbf{43 credits completed} \quad $|$ \quad Immatriculated in Dortmund with well over a year of studies remaining; \textbf{master's thesis still ahead}, and I would like to write it inside one of your projects. \textbf{Immatrikulationsbescheinigung} available on request.}
+      \resumeItem{\textbf{Relevant Coursework}: \textbf{Deep Learning}, \textbf{Industrial Data Science}, Data Science for Dynamic Systems, Monte Carlo Simulation, Applied Bayesian Data Analysis}
+      \resumeItemListEnd
+\resumeSubheading
+{\href{https://drive.google.com/file/d/1uhJKJk_aMCdEQaJ_YYWTfzUEIzZYQHqD}{\textcolor{black}{Vellore Institute of Technology}}}
+  {Vellore, India}
+  {Bachelor of Technology in \textbf{Computer Science}, CGPA: 8,00/10}{September 2020- May 2024}
+  \vspace{2pt}
+  \resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework}: \textbf{Artificial Intelligence}, \textbf{Natural Language Processing}, Database Management, Programming for Data Science, Social and Information Networks, Information Security Analysis}
+    \resumeItem{\textbf{Achievement \& Leadership:} Special Achiever award for winning 1st position in an international event organised by \textbf{NASA}; \href{https://drive.google.com/file/d/1NDBjCSFyY7hazB7o_EQTSosphDYL6pyY}{President, SAE Team Infinix (Official NASA HERC Team)} --- led a small cross-disciplinary build team against a fixed external deadline}
+  \resumeItemListEnd
+\resumeSubheading
+      {\textcolor{black}{Dr. D. Y. Patil University, Pune}}
+        {Pune, India}
+      {Master of Business Administration in AI and ML, CGPA: 9,12/10} {2024 - 2026}
+      \vspace{2pt}
+      \resumeItemListStart
+      \resumeItem{Studied alongside my work; useful here for the business side of digitization projects --- \textbf{Business Analytics}, \textbf{Business Intelligence}, Operations Management, Business Process analysis.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{\textbf{Projects}}
+
+\resumeSubHeadingListStart
+\vspace{4pt}
+\resumeProjectHeading{
+\textbf{\textcolor{accent}{Furnace Ops Assistant --- Retrieval-Augmented Search over Equipment Documentation}}
+$|$ \emph{React, TypeScript, Python, FastAPI, RAG, LLM API}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Built a \textbf{full-stack web application} that answers a plain-language maintenance question about an industrial furnace --- ``what do I check when the coil temperature alarm trips?'' --- with the exact manual passage the answer came from: a \textbf{React} single-page frontend talking to a \textbf{Python (FastAPI)} backend over a \textbf{REST API}.}
+  \resumeItem{Implemented the retrieval layer end to end --- document parsing, chunking, embeddings and \textbf{semantic search} over public industrial equipment manuals and a synthetic, self-generated maintenance log --- so that every answer is traceable to a cited source and an operator can verify it instead of trusting it.}
+  \resumeItem{Added the guardrails that decide whether such a tool is usable on a shop floor: an explicit ``not found in the documentation'' path when retrieval confidence is low, and a hand-written question-and-answer validation set re-run before any retrieval setting is changed.}
+  \resumeItem{Developed it with \textbf{Claude Code and Cursor AI} --- spec first, generated test scaffolds, every diff reviewed before merge --- and versioned it in \textbf{Git} with a branch and pull-request workflow.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Energy-Operations-Forecast}{\textcolor{accent}{Energy Operations Forecast}}}
+$|$ \emph{Python, Streamlit, Plotly, OAuth2, Scheduled Delivery}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Designed and shipped a five-page interactive \textbf{web application} over \textbf{9,651 half-hourly records} of electricity price, demand and weather across three market regions --- ingestion, scenario layer and interface, built end to end and alone.}
+  \resumeItem{Isolated the forecast generator behind a swappable interface so a trained model can replace the heuristic baseline without touching the application code, and routed the outputs to typed flat files for downstream import --- one dataset, three delivery channels.}
+  \resumeItem{Implemented a full \textbf{Google OAuth2} authorization-code flow with PKCE and state verification (bypassed to a demo user in the public build so the app can be evaluated without credentials), and \textbf{automated} weekly delivery of the outputs on a schedule via cron, with an Airflow DAG example included.}
+\resumeItemListEnd
+
+\resumeProjectHeading{
+\textbf{\href{https://github.com/NimeshBhavsar/Studierendenwerk-Dortmund-Freie-Zimmer}{\textcolor{accent}{Studierendenwerk Dortmund Freie Zimmer}}}
+$|$ \emph{Python, Web Scraping, Automation}
+}{}
+\vspace{2pt}
+\resumeItemListStart
+  \resumeItem{Developed a \textbf{web scraper} that monitors student accommodation listings on Studierendenwerk Dortmund's site, parsing the page structure and extracting room location, price and amenities into structured records for notification.}
+  \resumeItem{Started it because finding a room in Dortmund was genuinely hard, turned a recurring manual check into an \textbf{automated} one, and used it to secure my own accommodation --- self-initiated, small, and actually used.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------LANGUAGES-----------
+\section{{\textbf{Languages}}}
+\resumeItemListStart
+  \resumeItem{\textbf{English:} Fluent, written and spoken (working language) \quad $|$ \quad \textbf{Hindi:} Native \quad $|$ \quad \textbf{German:} A1 completed, A2 currently in progress}
+\resumeItemListEnd
+
+\end{document}
